@@ -1,0 +1,19 @@
+{
+ "n": 2000,
+ "prompts": 250,
+ "n_correct": 1720,
+ "n_incorrect": 280,
+ "mean_E_correct": 0.19597076978317873,
+ "mean_E_incorrect": 3.8843125475304467,
+ "pearson_r": -0.6737713009042531,
+ "top25_lowest_energy_acc": 100.0,
+ "accuracy_all": 86.0,
+ "provenance": {
+  "data": "results/fig3/energy_dga_gsm8k.jsonl",
+  "checkpoint": "runs/dga_gsm8k/ckpt-220",
+  "energy_model_iteration": 220,
+  "energy_export": "python scripts/export_energy.py --state runs/dga_gsm8k/state.pt --args runs/dga_gsm8k/args.json --out runs/dga_gsm8k/energy",
+  "command": "torchrun --nproc_per_node <NGPU> scripts/energy_analysis.py --ckpt runs/dga_gsm8k/ckpt-220 --energy runs/dga_gsm8k/energy --args runs/dga_gsm8k/args.json --num 2000 --K 8 --out results/fig3/energy_dga_gsm8k.jsonl",
+  "figure": "python paper/fig3_energy.py --out paper_outputs/fig3"
+ }
+}

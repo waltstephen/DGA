@@ -1,0 +1,256 @@
+{"key": "97f56b49f25f151f", "num": 1, "den": 1, "tokens": 212, "gt": [[49, 55, 53], 51], "pred": "49 + 55 - 53"}
+{"key": "3e5aabec03eba831", "num": 0, "den": 1, "tokens": 218, "gt": [[38, 92, 52], 78], "pred": "92 - 14"}
+{"key": "a11664dd6daac729", "num": 0, "den": 1, "tokens": 98, "gt": [[67, 47, 25], 5], "pred": "\nTo create an arithmetic expression that evaluates to the target number 5 using the numbers 67, 47, and 25, we need to consider the operations +, -, *, and / and ensure each number is used exactly once.\n\n1. Let's start by considering the largest numbers first: 77, 47, and 25.\n2. We can try to use these numbers to form an expression that results to 5.\n\n.\n\n3.<|eot_id|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|>"}
+{"key": "f6628836d61a8f2f", "num": 0, "den": 1, "tokens": 211, "gt": [[43, 41, 24], 26], "pred": "41 - 24"}
+{"key": "2c6a6e30da54194d", "num": 1, "den": 1, "tokens": 217, "gt": [[53, 56, 46], 63], "pred": "53 + 56 - 46"}
+{"key": "79816b6161fdca27", "num": 0, "den": 1, "tokens": 227, "gt": [[8, 58, 90], 24], "pred": "90-58"}
+{"key": "8f6bb5094c24629c", "num": 0, "den": 1, "tokens": 245, "gt": [[72, 91, 49], 30], "pred": "91 - 72 - 49"}
+{"key": "bd024cca30202598", "num": 0, "den": 1, "tokens": 227, "gt": [[9, 89, 69], 29], "pred": "69 - 9"}
+{"key": "eff18dfcc88db4f3", "num": 0, "den": 1, "tokens": 231, "gt": [[25, 53, 8], 36], "pred": "(53 - 25) - 8 + 16"}
+{"key": "40e72d9df04e3e16", "num": 0, "den": 1, "tokens": 226, "gt": [[4, 73, 84], 44], "pred": "73*4-4+4"}
+{"key": "ad7c86368522e2d8", "num": 0, "den": 1, "tokens": 219, "gt": [[6, 34, 51], 4], "pred": "11 - 7"}
+{"key": "6ab90abea3b70085", "num": 0, "den": 1, "tokens": 194, "gt": [[91, 85, 36], 30], "pred": "91 - 85 - 36"}
+{"key": "7d8bddc1b0113b5d", "num": 0, "den": 1, "tokens": 247, "gt": [[39, 96, 72], 52], "pred": "(96 - 39) / 72"}
+{"key": "b6ff787157443e55", "num": 0, "den": 1, "tokens": 210, "gt": [[43, 58, 61], 46], "pred": "89 - 43"}
+{"key": "1c6d5cc85e2ef4d3", "num": 0, "den": 1, "tokens": 213, "gt": [[13, 49, 80], 44], "pred": "80 / 13"}
+{"key": "7ee6fda20ef9837c", "num": 1, "den": 1, "tokens": 220, "gt": [[20, 28, 19], 67], "pred": "28 + 19 + 20"}
+{"key": "55dabeae6347f85d", "num": 0, "den": 1, "tokens": 170, "gt": [[90, 70, 30], 10], "pred": "(90 - 70) - 30"}
+{"key": "c3e65b1f4aa05e55", "num": 0, "den": 1, "tokens": 208, "gt": [[48, 96, 26], 74], "pred": "74"}
+{"key": "3cddc88f3058ab87", "num": 0, "den": 1, "tokens": 215, "gt": [[38, 100, 89], 49], "pred": "89-88+38+100"}
+{"key": "527df9b4e8123674", "num": 0, "den": 1, "tokens": 208, "gt": [[36, 29, 100], 93], "pred": "100 - 29"}
+{"key": "40bafec393703116", "num": 0, "den": 1, "tokens": 208, "gt": [[50, 49, 28], 27], "pred": "55 - 28"}
+{"key": "2a144f61df6ce35b", "num": 0, "den": 1, "tokens": 206, "gt": [[48, 54, 19], 25], "pred": "48 - 54 + 19"}
+{"key": "f32347c398395615", "num": 0, "den": 1, "tokens": 212, "gt": [[73, 42, 78], 37], "pred": "78 - 42"}
+{"key": "4809268dd270adee", "num": 0, "den": 1, "tokens": 217, "gt": [[54, 70, 8], 8], "pred": "(70 - 54)/8"}
+{"key": "fe993607c4b47e44", "num": 1, "den": 1, "tokens": 218, "gt": [[46, 35, 19], 100], "pred": "46 + 35 + 19"}
+{"key": "e118f96f6b4ab637", "num": 0, "den": 1, "tokens": 213, "gt": [[20, 41, 53], 74], "pred": "74"}
+{"key": "e72ee0e9be0f7afb", "num": 0, "den": 1, "tokens": 220, "gt": [[29, 46, 36], 39], "pred": "46 - 29 - 26"}
+{"key": "968b632e1e857fca", "num": 0, "den": 1, "tokens": 216, "gt": [[30, 87, 4], 33], "pred": "30 / 4 + 87"}
+{"key": "e82370c4a3a50217", "num": 0, "den": 1, "tokens": 217, "gt": [[57, 96, 38], 77], "pred": "77"}
+{"key": "91e1be933c7feead", "num": 0, "den": 1, "tokens": 214, "gt": [[51, 99, 13], 61], "pred": "54 + 7"}
+{"key": "3ee7b0ba48aa96d2", "num": 0, "den": 1, "tokens": 212, "gt": [[96, 99, 35], 32], "pred": "99 / 35"}
+{"key": "23634edd424f6779", "num": 0, "den": 1, "tokens": 211, "gt": [[41, 24, 83], 18], "pred": "18"}
+{"key": "4eb69f6a882f57b7", "num": 0, "den": 1, "tokens": 181, "gt": [[75, 17, 27], 6], "pred": "75 - 17 - 17"}
+{"key": "3ef7cdd05ae9dfca", "num": 1, "den": 1, "tokens": 210, "gt": [[32, 66, 34], 68], "pred": "66 - 32 + 34"}
+{"key": "0ed6d1220fcb3f7b", "num": 0, "den": 1, "tokens": 228, "gt": [[80, 1, 21], 60], "pred": "80 - 1"}
+{"key": "4dd461b3d9a9c128", "num": 0, "den": 1, "tokens": 212, "gt": [[82, 35, 4], 58], "pred": "82 - 4"}
+{"key": "64512adc65d66a37", "num": 1, "den": 1, "tokens": 217, "gt": [[80, 54, 39], 65], "pred": "80 - 54 + 39"}
+{"key": "95a2e668b0b87d17", "num": 0, "den": 1, "tokens": 220, "gt": [[74, 5, 20], 99], "pred": "74 + 25"}
+{"key": "49de0b0770b6a9f0", "num": 1, "den": 1, "tokens": 193, "gt": [[78, 48, 45], 75], "pred": "78 - 48 + 45"}
+{"key": "510624177e0b3484", "num": 0, "den": 1, "tokens": 231, "gt": [[66, 71, 46], 51], "pred": "71 - 66"}
+{"key": "01c961dfd97ff81c", "num": 0, "den": 1, "tokens": 222, "gt": [[80, 60, 63], 83], "pred": "83"}
+{"key": "a08666e521ba1301", "num": 0, "den": 1, "tokens": 224, "gt": [[43, 23, 64], 44], "pred": "43 - 23"}
+{"key": "33619f46f2a200a6", "num": 0, "den": 1, "tokens": 229, "gt": [[70, 8, 87], 25], "pred": "87 - 87"}
+{"key": "de587616031aa9b4", "num": 1, "den": 1, "tokens": 220, "gt": [[99, 79, 3], 23], "pred": "99 - 79 + 3"}
+{"key": "05bbf407bc6eec31", "num": 0, "den": 1, "tokens": 222, "gt": [[67, 14, 9], 72], "pred": "+14 - 9"}
+{"key": "baf4893e3d4b7676", "num": 1, "den": 1, "tokens": 210, "gt": [[31, 27, 78], 20], "pred": "78 - 27 - 31"}
+{"key": "f3ddf804fb3ff79f", "num": 0, "den": 1, "tokens": 205, "gt": [[24, 24, 34], 34], "pred": "24 + 24 - 14"}
+{"key": "08e0c0adc0f2c885", "num": 0, "den": 1, "tokens": 217, "gt": [[46, 21, 17], 42], "pred": "21 + 17"}
+{"key": "805d394a2638f6d0", "num": 1, "den": 1, "tokens": 218, "gt": [[48, 29, 16], 93], "pred": "48 + 29 + 16"}
+{"key": "96527d67bccab761", "num": 0, "den": 1, "tokens": 210, "gt": [[73, 49, 43], 79], "pred": "73 / 49 * 43"}
+{"key": "c4189767dbc54163", "num": 0, "den": 1, "tokens": 218, "gt": [[69, 18, 7], 58], "pred": "69 + 18 - 29"}
+{"key": "d945ea223bfc9f4c", "num": 0, "den": 1, "tokens": 208, "gt": [[79, 80, 47], 48], "pred": "79 - 47"}
+{"key": "6e983f55608ba6ed", "num": 1, "den": 1, "tokens": 217, "gt": [[76, 46, 26], 4], "pred": "76 - 46 - 26"}
+{"key": "fb2a5b3ca575667a", "num": 0, "den": 1, "tokens": 192, "gt": [[37, 71, 3], 37], "pred": "71 - 37 - 3"}
+{"key": "7db72e50371b0405", "num": 0, "den": 1, "tokens": 212, "gt": [[13, 98, 99], 12], "pred": "13 * 98 / 99"}
+{"key": "c56a1c64ff7d272d", "num": 0, "den": 1, "tokens": 210, "gt": [[75, 96, 36], 57], "pred": "96 - 36"}
+{"key": "232182c4559a2e7e", "num": 0, "den": 1, "tokens": 211, "gt": [[83, 29, 100], 12], "pred": "100 - 83"}
+{"key": "b8fa304484fe7ccf", "num": 1, "den": 1, "tokens": 218, "gt": [[18, 75, 68], 25], "pred": "18 + 75 - 68"}
+{"key": "cc19b83a3a40f120", "num": 1, "den": 1, "tokens": 211, "gt": [[57, 78, 55], 80], "pred": "(57 + 78) - 55"}
+{"key": "b8ed19c094689ddb", "num": 0, "den": 1, "tokens": 213, "gt": [[74, 56, 53], 71], "pred": "56 + 53"}
+{"key": "a6c9cdf2f444aad7", "num": 0, "den": 1, "tokens": 209, "gt": [[77, 19, 52], 6], "pred": "358 / 52"}
+{"key": "115c8d4824a03213", "num": 0, "den": 1, "tokens": 228, "gt": [[4, 7, 37], 48], "pred": "4 + 7 + 37 + 1"}
+{"key": "5a58666db7c3c16f", "num": 0, "den": 1, "tokens": 214, "gt": [[92, 63, 72], 43], "pred": "92 - 63 + 72"}
+{"key": "b171a9ac4c5b98d5", "num": 0, "den": 1, "tokens": 221, "gt": [[64, 27, 74], 37], "pred": "27 - 64"}
+{"key": "ea49ad188bc0e423", "num": 1, "den": 1, "tokens": 209, "gt": [[37, 1, 20], 18], "pred": "(37 - 20) + 1"}
+{"key": "9092dcccbba754fd", "num": 0, "den": 1, "tokens": 202, "gt": [[97, 98, 97], 99], "pred": "98 + 97"}
+{"key": "256e87cbbd0fad32", "num": 0, "den": 1, "tokens": 210, "gt": [[88, 84, 69], 73], "pred": "88 - 15"}
+{"key": "d876ae24c07907c1", "num": 0, "den": 1, "tokens": 220, "gt": [[74, 37, 48], 24], "pred": "(48 - 74) + 87"}
+{"key": "b77ba3daad5a2e0c", "num": 0, "den": 1, "tokens": 219, "gt": [[69, 31, 78], 40], "pred": "69 - 31"}
+{"key": "4a287e4f753a6ab8", "num": 0, "den": 1, "tokens": 228, "gt": [[92, 1, 1], 46], "pred": "92+1"}
+{"key": "3ce0c23690e4affa", "num": 0, "den": 1, "tokens": 222, "gt": [[33, 20, 7], 6], "pred": "(33 - 20) / 7"}
+{"key": "60fbe2a39bf9ad16", "num": 0, "den": 1, "tokens": 212, "gt": [[78, 89, 97], 86], "pred": "78 / 89"}
+{"key": "d2284183684b7f57", "num": 0, "den": 1, "tokens": 213, "gt": [[67, 39, 70], 98], "pred": "67 + 39 - 70"}
+{"key": "70d7d6ee77d08392", "num": 0, "den": 1, "tokens": 211, "gt": [[37, 1, 73], 37], "pred": "73"}
+{"key": "8f7d7ea194170f5e", "num": 1, "den": 1, "tokens": 223, "gt": [[14, 7, 44], 65], "pred": "(44 + 14) + 7"}
+{"key": "82d5f5b24c59565a", "num": 0, "den": 1, "tokens": 227, "gt": [[67, 4, 10], 73], "pred": "70 - 3 + 4"}
+{"key": "54c4ed149c603333", "num": 1, "den": 1, "tokens": 206, "gt": [[34, 30, 100], 96], "pred": "100 - 34 + 30"}
+{"key": "fa385b2cd36060a2", "num": 0, "den": 1, "tokens": 220, "gt": [[87, 68, 9], 10], "pred": "68-87 + 9"}
+{"key": "d5ae0c8c2b710c46", "num": 0, "den": 1, "tokens": 218, "gt": [[25, 52, 87], 60], "pred": "25 + 52 - 87"}
+{"key": "c5b7402392c20889", "num": 1, "den": 1, "tokens": 218, "gt": [[14, 69, 24], 31], "pred": "69 - 24 - 14"}
+{"key": "63dcfdb134bca4f1", "num": 0, "den": 1, "tokens": 223, "gt": [[5, 76, 17], 98], "pred": "76 - 5"}
+{"key": "c0a56aaf4beaf6f3", "num": 0, "den": 1, "tokens": 198, "gt": [[94, 38, 78], 22], "pred": "(94 + 38) - 78 - 32"}
+{"key": "43ebc21b74c837e6", "num": 1, "den": 1, "tokens": 231, "gt": [[49, 73, 81], 57], "pred": "81 - 73 + 49"}
+{"key": "b94b664f9adbff4f", "num": 0, "den": 1, "tokens": 211, "gt": [[66, 73, 60], 67], "pred": "73 - 66"}
+{"key": "2faeac2953a619a8", "num": 0, "den": 1, "tokens": 228, "gt": [[84, 96, 99], 87], "pred": "99 - 84 + 96 - 84"}
+{"key": "c2cd5cfbb77b2c73", "num": 0, "den": 1, "tokens": 213, "gt": [[17, 20, 12], 49], "pred": "(20 * 12 - 17) / 4"}
+{"key": "a2e56a1d2ae0c04b", "num": 0, "den": 1, "tokens": 229, "gt": [[90, 52, 9], 29], "pred": "\nTo find an arithmetic expression that evaluates to 29 using the numbers 90, 52, and 9, we need to consider the operations of addition, subtraction, multiplication, and division. We can start by trying to combine the numbers in a way that leads us to 29.\n\nFirst, let's try to use the numbers in90, 52, and 9 in a way that gives us exactly 29. We can start by considering the operations of addition and subtraction.\n\nOne possible approach is to use the numbers in90 and 52 in a way that gives us exactly 29. We can try to subtract 52 from 90, which gives us 38. Now, we need to find a way to use 38 to get 29.\n\nAnother approach is to use the numbers in90 and 9 in a way that gives us exactly 29. We can try to subtract 9 from 90, which gives us 81. Now, we need to find a way to use 81 to get 29.\n</reasoning>\n<answer>\n{}\n</answer><|eot_id|><|endoftext|>"}
+{"key": "1f0299586b7ad141", "num": 0, "den": 1, "tokens": 218, "gt": [[29, 98, 57], 70], "pred": "98 - 29"}
+{"key": "493f56b17d18f921", "num": 0, "den": 1, "tokens": 227, "gt": [[14, 32, 7], 39], "pred": "39"}
+{"key": "3929994ed4419c27", "num": 0, "den": 1, "tokens": 232, "gt": [[43, 40, 86], 83], "pred": "43 + 40"}
+{"key": "70b8d8a3497bc05b", "num": 0, "den": 1, "tokens": 227, "gt": [[51, 60, 99], 11], "pred": "99 - 50 / 2"}
+{"key": "45501e5de270397d", "num": 0, "den": 1, "tokens": 215, "gt": [[69, 80, 93], 82], "pred": "93 - 69"}
+{"key": "2e799cf26aa9fcb5", "num": 0, "den": 1, "tokens": 217, "gt": [[43, 70, 92], 21], "pred": "92 - 70 - 2"}
+{"key": "009d8e011dd27e5b", "num": 0, "den": 1, "tokens": 226, "gt": [[81, 70, 4], 7], "pred": "81 - 70"}
+{"key": "1f710aad11249761", "num": 0, "den": 1, "tokens": 221, "gt": [[30, 100, 93], 23], "pred": "93 - 30"}
+{"key": "f153e3d4a42e5836", "num": 0, "den": 1, "tokens": 211, "gt": [[69, 86, 74], 57], "pred": "86 - 69 - 74"}
+{"key": "3b8a5e5d1ea858f2", "num": 0, "den": 1, "tokens": 211, "gt": [[17, 92, 77], 32], "pred": "92 / 17"}
+{"key": "4dd157b9fa2efeb9", "num": 0, "den": 1, "tokens": 219, "gt": [[59, 13, 21], 93], "pred": "59 + 34"}
+{"key": "f704d3c1616eb11d", "num": 1, "den": 1, "tokens": 235, "gt": [[76, 50, 50], 76], "pred": "76 + 50 - 50"}
+{"key": "3a4f6cd21e2a2a1d", "num": 0, "den": 1, "tokens": 226, "gt": [[30, 8, 75], 37], "pred": "30*8"}
+{"key": "2546f719851d71f8", "num": 0, "den": 1, "tokens": 213, "gt": [[57, 1, 64], 6], "pred": "(58 / 64) * 64"}
+{"key": "c005d13d4326b567", "num": 1, "den": 1, "tokens": 208, "gt": [[28, 23, 28], 23], "pred": "(28 * 23) / 28"}
+{"key": "22747792a0c4fb19", "num": 0, "den": 1, "tokens": 215, "gt": [[21, 12, 81], 72], "pred": "12 - 21 - 21 -21"}
+{"key": "f37984ba521c5ec1", "num": 0, "den": 1, "tokens": 212, "gt": [[79, 46, 37], 88], "pred": "79 / 46 + 46"}
+{"key": "24e2fce70046b135", "num": 0, "den": 1, "tokens": 200, "gt": [[10, 99, 96], 7], "pred": "99 - 96"}
+{"key": "b5379901982ca2ac", "num": 0, "den": 1, "tokens": 206, "gt": [[99, 68, 95], 64], "pred": "999 - 95^2"}
+{"key": "9852a951c00e8a24", "num": 0, "den": 1, "tokens": 169, "gt": [[68, 32, 73], 37], "pred": "73 - 68 - 32"}
+{"key": "080432ffa17e1701", "num": 0, "den": 1, "tokens": 74, "gt": [[90, 43, 90], 43], "pred": "\nTo create an arithmetic expression that evaluates to 43 using the numbers 90, 43, and 90, we need to consider the operations and their (+, -, *, /) properties. We can start by trying to use the numbers in a way that allows us to reach the target.\n\n\nFirst,<|eot_id|><|eot_id|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|>"}
+{"key": "f67c643ed055a637", "num": 0, "den": 1, "tokens": 214, "gt": [[71, 18, 14], 67], "pred": "71 / 14"}
+{"key": "43061c3ecf6eab4f", "num": 0, "den": 1, "tokens": 211, "gt": [[76, 91, 66], 81], "pred": "91 - 10"}
+{"key": "4e4c19d68f0a04bf", "num": 0, "den": 1, "tokens": 229, "gt": [[91, 2, 52], 37], "pred": "91 - 2"}
+{"key": "06268882a1c3ebd8", "num": 1, "den": 1, "tokens": 178, "gt": [[88, 26, 94], 20], "pred": "88 + 26 - 94"}
+{"key": "272187169b506a7e", "num": 0, "den": 1, "tokens": 172, "gt": [[98, 10, 59], 49], "pred": "98 - 59 - 10"}
+{"key": "464b78a486ccb7e6", "num": 0, "den": 1, "tokens": 218, "gt": [[52, 45, 12], 5], "pred": "5"}
+{"key": "19929f37857c349c", "num": 0, "den": 1, "tokens": 213, "gt": [[31, 41, 75], 65], "pred": "74 - 31"}
+{"key": "fbc97a8e2dab1d8c", "num": 1, "den": 1, "tokens": 227, "gt": [[19, 3, 5], 52], "pred": "19 * 3 - 5"}
+{"key": "22caf505c6b71493", "num": 0, "den": 1, "tokens": 205, "gt": [[89, 98, 28], 19], "pred": "98 - 89 - 28 - 28"}
+{"key": "914743de337c6360", "num": 0, "den": 1, "tokens": 207, "gt": [[22, 62, 88], 48], "pred": "62 + 88 - 22 - 22"}
+{"key": "3fd5b3c9dbf17ba5", "num": 0, "den": 1, "tokens": 213, "gt": [[24, 49, 34], 39], "pred": "49 / 24 + 34"}
+{"key": "01fae732d84c78ba", "num": 0, "den": 1, "tokens": 212, "gt": [[72, 41, 67], 46], "pred": "4167"}
+{"key": "d2b44fb7d2b55f8d", "num": 0, "den": 1, "tokens": 143, "gt": [[44, 88, 25], 19], "pred": "(88 / 44) * 25 - 44"}
+{"key": "111882633c856066", "num": 0, "den": 1, "tokens": 221, "gt": [[79, 78, 42], 43], "pred": "79 - 42"}
+{"key": "12a8822b91462cf2", "num": 0, "den": 1, "tokens": 216, "gt": [[83, 18, 75], 10], "pred": "83 - 18 + 75 - 75"}
+{"key": "fdfd8dd24366524e", "num": 0, "den": 1, "tokens": 216, "gt": [[96, 44, 62], 10], "pred": "96-62-44"}
+{"key": "bb0a64adcfe29208", "num": 1, "den": 1, "tokens": 210, "gt": [[35, 52, 26], 61], "pred": "35 + 52 - 26"}
+{"key": "6265ba9c6284ad06", "num": 0, "den": 1, "tokens": 210, "gt": [[54, 17, 67], 4], "pred": "54 / 17"}
+{"key": "4d9fcf82e89f7ce8", "num": 0, "den": 1, "tokens": 229, "gt": [[53, 3, 48], 37], "pred": "58 - 3"}
+{"key": "826f3f1cf1369f88", "num": 0, "den": 1, "tokens": 211, "gt": [[76, 81, 52], 57], "pred": "52 - 76"}
+{"key": "5e1214fab951400f", "num": 0, "den": 1, "tokens": 225, "gt": [[17, 96, 91], 22], "pred": "91 - 17"}
+{"key": "0f4516829012f7db", "num": 0, "den": 1, "tokens": 205, "gt": [[52, 89, 25], 12], "pred": "52 + 89 - 25"}
+{"key": "798c887d3d1a24f9", "num": 0, "den": 1, "tokens": 209, "gt": [[61, 89, 58], 30], "pred": "89 - 58"}
+{"key": "a80650609d03f57f", "num": 0, "den": 1, "tokens": 211, "gt": [[60, 85, 87], 62], "pred": "87 - 25"}
+{"key": "41cf7a22ef6dddb3", "num": 0, "den": 1, "tokens": 217, "gt": [[5, 42, 51], 98], "pred": "51 * 42 / 5"}
+{"key": "a81993210b408a67", "num": 0, "den": 1, "tokens": 218, "gt": [[28, 54, 99], 73], "pred": "(99 - 28 - 54) - 27"}
+{"key": "2a806fd635107ed5", "num": 0, "den": 1, "tokens": 216, "gt": [[94, 44, 11], 90], "pred": "94 + 44 - 11 * 4"}
+{"key": "9166a2d98dc64d97", "num": 0, "den": 1, "tokens": 221, "gt": [[49, 44, 7], 86], "pred": "93-"}
+{"key": "ea9186ae26982caf", "num": 0, "den": 1, "tokens": 210, "gt": [[100, 23, 58], 65], "pred": "58 - 23"}
+{"key": "c0b85d2fc4e9979a", "num": 0, "den": 1, "tokens": 165, "gt": [[7, 18, 2], 32], "pred": "7 * 18 / 2 * 2"}
+{"key": "6900829297212d94", "num": 0, "den": 1, "tokens": 225, "gt": [[95, 73, 7], 29], "pred": "95 - 73"}
+{"key": "fa678481c7379c34", "num": 0, "den": 1, "tokens": 208, "gt": [[61, 42, 21], 40], "pred": "61 - 21"}
+{"key": "972cf3ba9d04276a", "num": 0, "den": 1, "tokens": 212, "gt": [[28, 27, 88], 87], "pred": "87"}
+{"key": "3e29cfb5c9fb217e", "num": 0, "den": 1, "tokens": 213, "gt": [[34, 53, 32], 55], "pred": "53 + 32"}
+{"key": "453b20a6eb26a309", "num": 0, "den": 1, "tokens": 226, "gt": [[29, 47, 65], 2], "pred": "65 / 29 - 47 / 29"}
+{"key": "1e21519c44a4ca3d", "num": 0, "den": 1, "tokens": 220, "gt": [[46, 56, 67], 35], "pred": "24 - 56 + 67"}
+{"key": "f36da9985204b992", "num": 0, "den": 1, "tokens": 104, "gt": [[99, 13, 40], 72], "pred": "\nTo find an arithmetic expression that evaluates to 72 using the numbers 99, 13, and 40, we need to consider the operations and, - each number exactly once. Let's break down the steps:\n\n1. Start with the largest number, 99. and try to use it in combination with the other numbers to reach the target.\n2. Consider the operations of addition, subtraction, multiplication, and division.\n\n.\n\nLet's try<|eot_id|><|eot_id|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|>"}
+{"key": "39db3fd8e9d03fa6", "num": 0, "den": 1, "tokens": 224, "gt": [[10, 91, 11], 19], "pred": "91 - 11 - 10"}
+{"key": "b1082765e2f1f558", "num": 0, "den": 1, "tokens": 230, "gt": [[96, 93, 89], 92], "pred": "3"}
+{"key": "13d12685ef53f45b", "num": 0, "den": 1, "tokens": 224, "gt": [[15, 78, 62], 1], "pred": "((78 / 62) * 15) / 15"}
+{"key": "4869efb322c34a24", "num": 1, "den": 1, "tokens": 168, "gt": [[52, 17, 97], 28], "pred": "97 - 52 - 17"}
+{"key": "067ede8c7cdde8be", "num": 0, "den": 1, "tokens": 211, "gt": [[79, 48, 81], 46], "pred": "79-33"}
+{"key": "2285f7035504d92e", "num": 0, "den": 1, "tokens": 159, "gt": [[21, 93, 76], 4], "pred": "(93 - 21) / 76"}
+{"key": "83e328a8568b6319", "num": 0, "den": 1, "tokens": 224, "gt": [[52, 68, 27], 11], "pred": "38 - 27"}
+{"key": "ae0dde74c8e8766a", "num": 0, "den": 1, "tokens": 213, "gt": [[45, 72, 25], 52], "pred": "3240/25"}
+{"key": "8b866d99840bf238", "num": 0, "den": 1, "tokens": 221, "gt": [[23, 22, 1], 2], "pred": "23 - 22"}
+{"key": "9ae8437c390e76aa", "num": 0, "den": 1, "tokens": 214, "gt": [[60, 77, 70], 66], "pred": "77 - 11"}
+{"key": "25812c21e331d3b3", "num": 0, "den": 1, "tokens": 217, "gt": [[52, 88, 46], 94], "pred": "88 - 46 + 46"}
+{"key": "b72db0090b6d8c03", "num": 0, "den": 1, "tokens": 235, "gt": [[58, 55, 73], 76], "pred": "\nTo find an arithmetic expression that evaluates to 76 using the numbers 58, 55, and 73, we need to consider the operations +, -, *, and / and ensure each number is used exactly once. Let\n\n's start with the given numbers and see if we can find a way to use them to reach the target of 76.\n\nFirst, let's try to use the largest number, 73, to see if we can reach the target by We can subtract 73 from 76 to get 3. Now, we need to find a way to reach 3 using the remaining numbers 3 and 55.\n\nNext, let's try to use the number 55 to see if we can reach the target by We can subtract 55 from 58 to get 3. Now, we need to find a way to reach 3 using the remaining number 3.\n\nFinally, we can use the number 3 to reach the target by subtracting 3 from 3, which gives us \n</reasoning>\n<answer>\n\\boxed{73 + 58 - 55 - 3><|eot_id|><|endoftext|>"}
+{"key": "78f7ddbae98226ee", "num": 0, "den": 1, "tokens": 243, "gt": [[87, 21, 86], 22], "pred": "(87 - 86) / 21"}
+{"key": "fbf08805cfe1fc38", "num": 0, "den": 1, "tokens": 212, "gt": [[76, 41, 59], 24], "pred": "76 - 41 - 59"}
+{"key": "9461128b2670308e", "num": 1, "den": 1, "tokens": 136, "gt": [[19, 45, 98], 34], "pred": "98 - 45 - 19"}
+{"key": "f063991c2b9c8f89", "num": 0, "den": 1, "tokens": 226, "gt": [[5, 69, 79], 5], "pred": "79 - 5"}
+{"key": "0b34abc59a52ac74", "num": 1, "den": 1, "tokens": 230, "gt": [[28, 5, 11], 34], "pred": "28 + 11 - 5"}
+{"key": "487e3e7621d36d7b", "num": 0, "den": 1, "tokens": 212, "gt": [[20, 12, 63], 55], "pred": "63 - 12 - 20 + 20"}
+{"key": "acd304ec0c26f309", "num": 0, "den": 1, "tokens": 207, "gt": [[13, 76, 80], 12], "pred": "76 - 60"}
+{"key": "bf511360d976a5b9", "num": 1, "den": 1, "tokens": 212, "gt": [[32, 44, 20], 32], "pred": "44 + 20 - 32"}
+{"key": "36e53fb0cedd214c", "num": 0, "den": 1, "tokens": 238, "gt": [[6, 2, 38], 34], "pred": "(38 / 2) + 6"}
+{"key": "419b2db57f1e99b3", "num": 0, "den": 1, "tokens": 226, "gt": [[59, 38, 95], 2], "pred": "95 - 58 - 59"}
+{"key": "ecd881cdf41d6344", "num": 0, "den": 1, "tokens": 227, "gt": [[89, 79, 88], 80], "pred": "89 - 78 + 1 + 79"}
+{"key": "5b9226ca2b93f7c3", "num": 0, "den": 1, "tokens": 222, "gt": [[18, 89, 9], 98], "pred": "100"}
+{"key": "606f33d8121c797d", "num": 0, "den": 1, "tokens": 214, "gt": [[27, 83, 91], 35], "pred": "3 + 32"}
+{"key": "6ecac67f972303f0", "num": 0, "den": 1, "tokens": 213, "gt": [[79, 99, 61], 81], "pred": "99 - 79 + 61 - 20 - 41"}
+{"key": "2458a69382b03473", "num": 0, "den": 1, "tokens": 210, "gt": [[89, 25, 30], 34], "pred": "89-25"}
+{"key": "165dee9d67a47fd8", "num": 0, "den": 1, "tokens": 219, "gt": [[88, 15, 78], 5], "pred": "88 - 83"}
+{"key": "aa120e386ece44ce", "num": 0, "den": 1, "tokens": 221, "gt": [[80, 82, 47], 45], "pred": "82 - 40 - 47"}
+{"key": "846e6cc65c7adb39", "num": 0, "den": 1, "tokens": 216, "gt": [[92, 43, 58], 77], "pred": "92 - 43"}
+{"key": "1b085fd2776a3796", "num": 1, "den": 1, "tokens": 214, "gt": [[22, 30, 33], 41], "pred": "30 + 33 -22"}
+{"key": "4a6df9b26e5aa6af", "num": 0, "den": 1, "tokens": 206, "gt": [[90, 22, 61], 7], "pred": "112 - 61"}
+{"key": "c61a1c623b4773f6", "num": 1, "den": 1, "tokens": 212, "gt": [[70, 43, 66], 47], "pred": "70 + 43 - 66"}
+{"key": "f54e5908dd39618e", "num": 0, "den": 1, "tokens": 211, "gt": [[92, 81, 82], 71], "pred": "92 - 81"}
+{"key": "0a95aed649eac7b9", "num": 0, "den": 1, "tokens": 208, "gt": [[42, 21, 39], 78], "pred": "60 - 42"}
+{"key": "bf265ea0b756d0b1", "num": 1, "den": 1, "tokens": 208, "gt": [[93, 11, 74], 30], "pred": "93 + 11 - 74"}
+{"key": "ab1a8ce81bee6c86", "num": 0, "den": 1, "tokens": 200, "gt": [[47, 100, 78], 25], "pred": "47 + 100 + 78 - 100"}
+{"key": "6eaf47975e744cf4", "num": 0, "den": 1, "tokens": 220, "gt": [[3, 64, 55], 12], "pred": "(64 - 55) + (15 - 3)"}
+{"key": "979bc61c6086d875", "num": 0, "den": 1, "tokens": 212, "gt": [[87, 28, 35], 94], "pred": "59 + 35"}
+{"key": "d42f67e1fa1b2319", "num": 0, "den": 1, "tokens": 212, "gt": [[88, 92, 76], 80], "pred": "88 - 92 + 76"}
+{"key": "28012aa2c951c3d8", "num": 0, "den": 1, "tokens": 218, "gt": [[11, 85, 44], 81], "pred": ""}
+{"key": "3f548041370f3ef9", "num": 1, "den": 1, "tokens": 213, "gt": [[11, 35, 12], 36], "pred": "(35 - 11) + 12"}
+{"key": "436f689e776e151c", "num": 0, "den": 1, "tokens": 184, "gt": [[22, 44, 88], 11], "pred": "88 - 44 - 22 - 11"}
+{"key": "1a9cb1436daf6738", "num": 1, "den": 1, "tokens": 222, "gt": [[36, 34, 16], 18], "pred": "(36 - 34) + 16"}
+{"key": "8e91ccbd96f13049", "num": 0, "den": 1, "tokens": 203, "gt": [[72, 28, 55], 45], "pred": "1104"}
+{"key": "69464492e3edb603", "num": 0, "den": 1, "tokens": 212, "gt": [[58, 52, 72], 66], "pred": "58 / 52 - 52"}
+{"key": "390b1f8c300e61a1", "num": 0, "den": 1, "tokens": 235, "gt": [[2, 87, 90], 5], "pred": "90 - 2"}
+{"key": "4e7632e8e44c71ac", "num": 1, "den": 1, "tokens": 214, "gt": [[83, 45, 36], 92], "pred": "83 + 45 - 36"}
+{"key": "1757b2643cf17378", "num": 0, "den": 1, "tokens": 220, "gt": [[33, 21, 52], 2], "pred": "52 / 21"}
+{"key": "bc4c0461dc2fb7a1", "num": 0, "den": 1, "tokens": 209, "gt": [[57, 58, 28], 27], "pred": "3306 / 28 - 58"}
+{"key": "04ee04cf6f937d61", "num": 1, "den": 1, "tokens": 220, "gt": [[7, 82, 61], 28], "pred": "7 + 82 - 61"}
+{"key": "7242ae1f5ede6e42", "num": 0, "den": 1, "tokens": 216, "gt": [[67, 27, 71], 23], "pred": "71 - 27"}
+{"key": "8e78e0a04ff172ed", "num": 0, "den": 1, "tokens": 220, "gt": [[68, 16, 89], 37], "pred": "89 / 16"}
+{"key": "a672d5f955fa52ab", "num": 0, "den": 1, "tokens": 215, "gt": [[77, 43, 26], 60], "pred": "2 * 26"}
+{"key": "b5f7f6f4c80cab21", "num": 0, "den": 1, "tokens": 210, "gt": [[33, 92, 17], 76], "pred": "92-16"}
+{"key": "17ed58407b38f448", "num": 0, "den": 1, "tokens": 209, "gt": [[16, 87, 86], 17], "pred": "157 / 16"}
+{"key": "6c8d29833542c5c1", "num": 0, "den": 1, "tokens": 224, "gt": [[72, 68, 9], 13], "pred": "81 - 68"}
+{"key": "ad42f7062f94c5b7", "num": 0, "den": 1, "tokens": 209, "gt": [[84, 41, 66], 23], "pred": "84 + 41 - 66"}
+{"key": "50714f19a7ff9c9e", "num": 0, "den": 1, "tokens": 211, "gt": [[94, 31, 30], 94], "pred": "94 * 31 / 31"}
+{"key": "69dd7c5b279fb02c", "num": 0, "den": 1, "tokens": 207, "gt": [[47, 79, 71], 39], "pred": "47 + 79 - 71"}
+{"key": "3d9781fd00ce8b3e", "num": 0, "den": 1, "tokens": 235, "gt": [[59, 58, 5], 4], "pred": "59 / 5"}
+{"key": "33dd609600ed7e1d", "num": 1, "den": 1, "tokens": 211, "gt": [[95, 34, 52], 9], "pred": "(95 - 34) - 52"}
+{"key": "8af5eaa77654d5b2", "num": 0, "den": 1, "tokens": 213, "gt": [[22, 52, 37], 7], "pred": "(22 + 52) - 37 - 30"}
+{"key": "949bac2fd7cf21f8", "num": 0, "den": 1, "tokens": 225, "gt": [[94, 57, 2], 35], "pred": "27 + 37"}
+{"key": "4bbf816c12c0f3f8", "num": 0, "den": 1, "tokens": 220, "gt": [[18, 37, 2], 73], "pred": "74"}
+{"key": "e3a4e207820b77d0", "num": 0, "den": 1, "tokens": 213, "gt": [[27, 16, 63], 74], "pred": "36 + 16 - 27 + 16"}
+{"key": "b85747e7c67f9ed4", "num": 0, "den": 1, "tokens": 210, "gt": [[94, 69, 35], 60], "pred": "94 - 34"}
+{"key": "0e09f3d65493b761", "num": 1, "den": 1, "tokens": 212, "gt": [[69, 33, 59], 95], "pred": "69 - 33 + 59"}
+{"key": "19b0741c93ba61aa", "num": 0, "den": 1, "tokens": 222, "gt": [[82, 96, 2], 16], "pred": "(96 - 82) / 2"}
+{"key": "7569120f1b63ab50", "num": 0, "den": 1, "tokens": 212, "gt": [[35, 20, 11], 26], "pred": "35 - 11"}
+{"key": "b3a55abcb634dd11", "num": 0, "den": 1, "tokens": 215, "gt": [[41, 99, 76], 64], "pred": "99 - 41"}
+{"key": "5ca39095e5825026", "num": 1, "den": 1, "tokens": 209, "gt": [[12, 71, 32], 91], "pred": "71 - 12 + 32"}
+{"key": "8fa543181a508056", "num": 0, "den": 1, "tokens": 208, "gt": [[33, 73, 94], 54], "pred": "9473"}
+{"key": "cf2442b1f943fa84", "num": 0, "den": 1, "tokens": 230, "gt": [[6, 96, 38], 64], "pred": "6 - 38"}
+{"key": "7ff40e395b9f9354", "num": 1, "den": 1, "tokens": 223, "gt": [[43, 8, 23], 58], "pred": "43 - 8 + 23"}
+{"key": "8ddbf269369296be", "num": 0, "den": 1, "tokens": 236, "gt": [[4, 15, 15], 4], "pred": "(15 - 15) / 15"}
+{"key": "097566e51fff96ef", "num": 0, "den": 1, "tokens": 212, "gt": [[94, 90, 86], 98], "pred": "94 / 90"}
+{"key": "0151570fceee0589", "num": 1, "den": 1, "tokens": 220, "gt": [[80, 2, 40], 1], "pred": "(80 / 40) / 2"}
+{"key": "e06a55ecb787f53c", "num": 0, "den": 1, "tokens": 237, "gt": [[34, 5, 1], 40], "pred": "34 - 1 + 5"}
+{"key": "3d5315a4f403272c", "num": 0, "den": 1, "tokens": 219, "gt": [[38, 21, 31], 3], "pred": "..."}
+{"key": "52f2e202402e0fa1", "num": 0, "den": 1, "tokens": 222, "gt": [[86, 21, 74], 9], "pred": "86 - 74"}
+{"key": "02106327b702efd8", "num": 1, "den": 1, "tokens": 219, "gt": [[7, 92, 30], 69], "pred": "7 + 92 - 30"}
+{"key": "0351582d30ceb0c7", "num": 0, "den": 1, "tokens": 229, "gt": [[86, 36, 25], 25], "pred": "25 / 1"}
+{"key": "1b37f011106bf68b", "num": 1, "den": 1, "tokens": 203, "gt": [[23, 29, 33], 39], "pred": "33 - 23 + 29"}
+{"key": "ad7f30bde864dabe", "num": 0, "den": 1, "tokens": 210, "gt": [[91, 89, 61], 63], "pred": "91 - 28"}
+{"key": "434a11f73d35eeb0", "num": 0, "den": 1, "tokens": 216, "gt": [[58, 12, 30], 76], "pred": "58 - 12 + 30 - 10"}
+{"key": "c180bc58e23eb766", "num": 0, "den": 1, "tokens": 195, "gt": [[43, 25, 25], 43], "pred": "43 - 25"}
+{"key": "3275a284ae5fd9c6", "num": 0, "den": 1, "tokens": 159, "gt": [[61, 60, 4], 3], "pred": "(61 - 60) - 4"}
+{"key": "27a15a3eb2f678ac", "num": 0, "den": 1, "tokens": 221, "gt": [[4, 12, 97], 81], "pred": "-"}
+{"key": "a8e3b9ba30acd982", "num": 0, "den": 1, "tokens": 228, "gt": [[10, 36, 8], 38], "pred": "36 + (80 - 8) - 10"}
+{"key": "026fdab7cde51778", "num": 0, "den": 1, "tokens": 215, "gt": [[48, 34, 17], 3], "pred": "82-17/17"}
+{"key": "ff309dbd1202f6c8", "num": 1, "den": 1, "tokens": 215, "gt": [[22, 58, 36], 44], "pred": "58 + 22 - 36"}
+{"key": "4af9cffc7802e0c2", "num": 0, "den": 1, "tokens": 213, "gt": [[56, 86, 24], 54], "pred": "86 - 32"}
+{"key": "e699c28fb6126f09", "num": 0, "den": 1, "tokens": 228, "gt": [[13, 65, 64], 12], "pred": "65 - 64 + 13"}
+{"key": "aea74d15426ada0c", "num": 1, "den": 1, "tokens": 154, "gt": [[28, 4, 25], 49], "pred": "25 + 28 - 4"}
+{"key": "15b822c1d7f9ff47", "num": 0, "den": 1, "tokens": 218, "gt": [[4, 89, 12], 73], "pred": "12 * 4 + 5"}
+{"key": "de5900e4fad074c7", "num": 0, "den": 1, "tokens": 213, "gt": [[27, 76, 38], 11], "pred": " 27 - 38 + 22 "}
+{"key": "07357ed6136d7ceb", "num": 0, "den": 1, "tokens": 220, "gt": [[89, 45, 15], 59], "pred": "89 - 15"}
+{"key": "42813a8ba02fe8df", "num": 0, "den": 1, "tokens": 234, "gt": [[32, 70, 31], 70], "pred": "..."}
+{"key": "6a214ac1af477f19", "num": 1, "den": 1, "tokens": 231, "gt": [[44, 22, 28], 38], "pred": "44 + (22 - 28)"}
+{"key": "f9f7c757d2b8ba63", "num": 0, "den": 1, "tokens": 214, "gt": [[68, 55, 86], 73], "pred": "68 - 55 + 86"}
+{"key": "c31232e1476005d8", "num": 0, "den": 1, "tokens": 218, "gt": [[61, 13, 33], 41], "pred": "\nTo find an arithmetic expression that evaluates to 41 using the numbers 61, 13, and 33, we need to consider the operations and, -, *, and / We can start by trying to combine the numbers in a way that leads us to 41.\n\nFirst, let's try to use the numbers 61 and 13. We can add 61 and 13 to get 74. Now, we need to find a way to use 74 to get 41. We can subtract 33 from 74 to get 41.\n\nSo, another way is to use the numbers 61 and 13. We can add 61 and 13 to get 74. Now, we need to find a way to use 74 to get 41. We can subtract 33 from 74 to get 41.\n\nTherefore, the arithmetic expression that evaluates to 41 using the numbers 61, 13, and 33 is 74 - 33.\n</reasoning>\n\\boxed{74 - 33><|eot_id|><|endoftext|>"}
+{"key": "ea7c5462dbfe4eb1", "num": 0, "den": 1, "tokens": 180, "gt": [[1, 18, 51], 33], "pred": "51 - 18 + 1"}
+{"key": "b99d165cdbf90ab0", "num": 0, "den": 1, "tokens": 210, "gt": [[44, 97, 22], 75], "pred": "97 / 22"}
+{"key": "ead848c019ce3850", "num": 1, "den": 1, "tokens": 222, "gt": [[83, 72, 16], 27], "pred": "83 - 72 + 16"}
+{"key": "eba951d713665b84", "num": 0, "den": 1, "tokens": 217, "gt": [[74, 85, 51], 62], "pred": "74-85+1"}
+{"key": "0c6b7b88baf989b1", "num": 0, "den": 1, "tokens": 215, "gt": [[21, 75, 93], 39], "pred": "75 - 21"}
+{"key": "db46e23cf636ce19", "num": 0, "den": 1, "tokens": 218, "gt": [[43, 49, 36], 56], "pred": "49 - 36"}
+{"key": "1b416d8f0927479a", "num": 0, "den": 1, "tokens": 220, "gt": [[21, 39, 89], 71], "pred": "21 * 2 + 39"}
+{"key": "49a0915b503eccc3", "num": 0, "den": 1, "tokens": 216, "gt": [[57, 7, 4], 68], "pred": "7 * 4 + 57"}
+{"key": "fa9c43ace2a1da10", "num": 0, "den": 1, "tokens": 205, "gt": [[84, 88, 53], 57], "pred": "88 + 84 - 53"}

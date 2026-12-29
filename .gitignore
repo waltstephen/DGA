@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+# Hugging Face dataset YijiaFan/DGA-artifacts (baseline code, shared train splits, test generations) and checkpoints
+artifacts/
+checkpoints/
+# training / evaluation outputs
+logs/
+runs/*/ckpt-*/
+runs/*/checkpoint-*/
+runs/*/state.pt
+runs/*/best.txt
+runs/*/energy/

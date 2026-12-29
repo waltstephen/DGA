@@ -1,0 +1,116 @@
+{
+ "setups": {
+  "countdown_256": {
+   "model": "GSAI-ML/LLaDA-8B-Instruct",
+   "checkpoint": null,
+   "gen_length": 256,
+   "diffusion_steps": 128,
+   "block_length": 32,
+   "n": 256,
+   "files": [
+    "countdown_instruct_256_128_0_generations.json",
+    "countdown_instruct_256_128_1_generations.json",
+    "countdown_instruct_256_128_2_generations.json",
+    "countdown_instruct_256_128_3_generations.json"
+   ]
+  },
+  "gsm8k_256": {
+   "model": "GSAI-ML/LLaDA-8B-Instruct",
+   "checkpoint": null,
+   "gen_length": 256,
+   "diffusion_steps": 128,
+   "block_length": 32,
+   "n": 1319,
+   "files": [
+    "gsm8k_instruct_256_128_0_generations.json",
+    "gsm8k_instruct_256_128_1_generations.json",
+    "gsm8k_instruct_256_128_2_generations.json",
+    "gsm8k_instruct_256_128_3_generations.json"
+   ]
+  },
+  "gsm8k_512": {
+   "model": "GSAI-ML/LLaDA-8B-Instruct",
+   "checkpoint": null,
+   "gen_length": 512,
+   "diffusion_steps": 256,
+   "block_length": 32,
+   "n": 1319,
+   "files": [
+    "gsm8k_instruct_512_256_0_generations.json",
+    "gsm8k_instruct_512_256_1_generations.json",
+    "gsm8k_instruct_512_256_2_generations.json",
+    "gsm8k_instruct_512_256_3_generations.json"
+   ]
+  },
+  "humaneval_256": {
+   "model": "GSAI-ML/LLaDA-8B-Instruct",
+   "checkpoint": null,
+   "gen_length": 256,
+   "diffusion_steps": 128,
+   "block_length": 32,
+   "n": 164,
+   "files": [
+    "humaneval_instruct_256_128_0_generations.json",
+    "humaneval_instruct_256_128_1_generations.json",
+    "humaneval_instruct_256_128_2_generations.json",
+    "humaneval_instruct_256_128_3_generations.json"
+   ]
+  },
+  "math_256": {
+   "model": "GSAI-ML/LLaDA-8B-Instruct",
+   "checkpoint": null,
+   "gen_length": 256,
+   "diffusion_steps": 128,
+   "block_length": 32,
+   "n": 500,
+   "files": [
+    "math_instruct_256_128_0_generations.json",
+    "math_instruct_256_128_1_generations.json",
+    "math_instruct_256_128_2_generations.json",
+    "math_instruct_256_128_3_generations.json"
+   ]
+  },
+  "math_512": {
+   "model": "GSAI-ML/LLaDA-8B-Instruct",
+   "checkpoint": null,
+   "gen_length": 512,
+   "diffusion_steps": 256,
+   "block_length": 32,
+   "n": 500,
+   "files": [
+    "math_instruct_512_256_0_generations.json",
+    "math_instruct_512_256_1_generations.json",
+    "math_instruct_512_256_2_generations.json",
+    "math_instruct_512_256_3_generations.json"
+   ]
+  },
+  "mbpp_256": {
+   "model": "GSAI-ML/LLaDA-8B-Instruct",
+   "checkpoint": null,
+   "gen_length": 256,
+   "diffusion_steps": 128,
+   "block_length": 32,
+   "n": 257,
+   "files": [
+    "mbpp_instruct_256_128_0_generations.json",
+    "mbpp_instruct_256_128_1_generations.json",
+    "mbpp_instruct_256_128_2_generations.json",
+    "mbpp_instruct_256_128_3_generations.json"
+   ]
+  },
+  "sudoku_256": {
+   "model": "GSAI-ML/LLaDA-8B-Instruct",
+   "checkpoint": null,
+   "gen_length": 256,
+   "diffusion_steps": 128,
+   "block_length": 32,
+   "n": 256,
+   "files": [
+    "sudoku_instruct_256_128_0_generations.json",
+    "sudoku_instruct_256_128_1_generations.json",
+    "sudoku_instruct_256_128_2_generations.json",
+    "sudoku_instruct_256_128_3_generations.json"
+   ]
+  }
+ }
+}

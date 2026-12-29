@@ -1,0 +1,17 @@
+{
+ "method": "d1",
+ "task": "gsm8k",
+ "gpus": "2,3,4,5",
+ "nproc": 4,
+ "port": 29651,
+ "rollouts_requested": 61440,
+ "bf16_base": 1,
+ "grad_accum": 4,
+ "num_iterations": 12,
+ "global_batch": 96,
+ "max_steps": 7680,
+ "save_steps": 372,
+ "rollouts_per_step": 8.0,
+ "rollouts_total": 61440,
+ "rollouts_per_checkpoint": 2976
+}

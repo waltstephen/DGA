@@ -1,0 +1,21 @@
+# Baselines (Diffu-GRPO, wd1, d-TreeRPO official trainers in artifacts/baselines/, baselines/launch_*.sh), Python 3.10:
+#   pip install --index-url https://download.pytorch.org/whl/cu128 torch==2.7.1  then  pip install -r requirements-baselines.txt
+torch==2.7.1
+numpy<2
+pandas
+transformers==4.49.0
+accelerate==1.4.0
+peft==0.15.1
+datasets==3.3.2
+trl @ git+https://github.com/huggingface/trl.git@0f88c179e30b3439467942a08c3190f624d5c423
+tiktoken==0.9.0
+sentencepiece
+evaluate
+scipy
+tqdm
+regex
+scikit-learn
+wandb==0.15.3
+bitsandbytes>=0.46
+deepspeed==0.16.4
+rich

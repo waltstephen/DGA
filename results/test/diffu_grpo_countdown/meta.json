@@ -1,0 +1,18 @@
+{
+ "setups": {
+  "countdown_256": {
+   "model": "GSAI-ML/LLaDA-8B-Instruct",
+   "checkpoint": "runs/diffu_grpo_countdown/checkpoint-1488",
+   "gen_length": 256,
+   "diffusion_steps": 128,
+   "block_length": 32,
+   "n": 256,
+   "files": [
+    "countdown_diffu_grpo_countdown_checkpoint-1488_256_128_0_generations.json",
+    "countdown_diffu_grpo_countdown_checkpoint-1488_256_128_1_generations.json",
+    "countdown_diffu_grpo_countdown_checkpoint-1488_256_128_2_generations.json",
+    "countdown_diffu_grpo_countdown_checkpoint-1488_256_128_3_generations.json"
+   ]
+  }
+ }
+}

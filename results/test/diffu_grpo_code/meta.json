@@ -1,0 +1,32 @@
+{
+ "setups": {
+  "humaneval_256": {
+   "model": "GSAI-ML/LLaDA-8B-Instruct",
+   "checkpoint": "runs/diffu_grpo_code/checkpoint-496",
+   "gen_length": 256,
+   "diffusion_steps": 128,
+   "block_length": 32,
+   "n": 164,
+   "files": [
+    "humaneval_diffu_grpo_code_checkpoint-496_256_128_0_generations.json",
+    "humaneval_diffu_grpo_code_checkpoint-496_256_128_1_generations.json",
+    "humaneval_diffu_grpo_code_checkpoint-496_256_128_2_generations.json",
+    "humaneval_diffu_grpo_code_checkpoint-496_256_128_3_generations.json"
+   ]
+  },
+  "mbpp_256": {
+   "model": "GSAI-ML/LLaDA-8B-Instruct",
+   "checkpoint": "runs/diffu_grpo_code/checkpoint-496",
+   "gen_length": 256,
+   "diffusion_steps": 128,
+   "block_length": 32,
+   "n": 257,
+   "files": [
+    "mbpp_diffu_grpo_code_checkpoint-496_256_128_0_generations.json",
+    "mbpp_diffu_grpo_code_checkpoint-496_256_128_1_generations.json",
+    "mbpp_diffu_grpo_code_checkpoint-496_256_128_2_generations.json",
+    "mbpp_diffu_grpo_code_checkpoint-496_256_128_3_generations.json"
+   ]
+  }
+ }
+}

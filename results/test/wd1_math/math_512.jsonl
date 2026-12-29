@@ -1,0 +1,500 @@
+{"key": "444195717133ec29", "num": 0, "den": 1, "tokens": 501, "gt": "\\left( 3, \\frac{\\pi}{2} \\right)", "pred": "(3, \\frac{2\\pi}{3})"}
+{"key": "d1c4ef9d16285e5b", "num": 0, "den": 1, "tokens": 471, "gt": "\\text{Evelyn}", "pred": "\\text{ngela}"}
+{"key": "f56ad77151af9a46", "num": 0, "den": 1, "tokens": 400, "gt": "3\\sqrt{13}", "pred": "9\\sqrt{3}"}
+{"key": "387d95f6f536882c", "num": 0, "den": 1, "tokens": 432, "gt": "284", "pred": "123"}
+{"key": "08d0b374d79b243d", "num": 1, "den": 1, "tokens": 246, "gt": "-50", "pred": "-50"}
+{"key": "bd5a74cc55984588", "num": 0, "den": 1, "tokens": 230, "gt": "6+9i", "pred": "12 + 9i"}
+{"key": "59f33c30e4b62a7f", "num": 0, "den": 1, "tokens": 372, "gt": "10", "pred": "51"}
+{"key": "c1a1d25cc6c6dc58", "num": 0, "den": 1, "tokens": 285, "gt": "-2 + 7i", "pred": "7i - 2"}
+{"key": "9550ae5e8e1f2e8b", "num": 0, "den": 1, "tokens": 253, "gt": "720", "pred": "4320"}
+{"key": "1d2eed8799b483e2", "num": 0, "den": 1, "tokens": 471, "gt": "3, 5, 7", "pred": "6"}
+{"key": "bb8b6975d5be3d1a", "num": 1, "den": 1, "tokens": 230, "gt": "12", "pred": "12"}
+{"key": "6d222c7a9d419bdd", "num": 0, "den": 1, "tokens": 490, "gt": "1.25", "pred": "0.75"}
+{"key": "6a529ac6e1cbf9bb", "num": 1, "den": 1, "tokens": 238, "gt": "\\frac{3}{2}", "pred": "\\frac{3}{2}"}
+{"key": "5e87ee68ef8dc94d", "num": 1, "den": 1, "tokens": 308, "gt": "12", "pred": "12"}
+{"key": "d27e49a267ea0360", "num": 1, "den": 1, "tokens": 157, "gt": "11", "pred": "11"}
+{"key": "ca087c900dbad388", "num": 0, "den": 1, "tokens": 522, "gt": "(6,31,-1)", "pred": "(-9, 12, 1)"}
+{"key": "64f5fed3f5b25c2c", "num": 0, "den": 1, "tokens": 511, "gt": "\\frac{35}{64}", "pred": "1"}
+{"key": "9c42a74844e78e39", "num": 0, "den": 1, "tokens": 463, "gt": "46", "pred": "45^\\circ"}
+{"key": "9860f9a1f36980db", "num": 1, "den": 1, "tokens": 266, "gt": "3", "pred": "3"}
+{"key": "3542900f73c15266", "num": 1, "den": 1, "tokens": 217, "gt": "0", "pred": "0"}
+{"key": "72cc9a497f465579", "num": 0, "den": 1, "tokens": 477, "gt": "501", "pred": "1001"}
+{"key": "634a0d1cc63fc1cb", "num": 1, "den": 1, "tokens": 485, "gt": "-1", "pred": "-1"}
+{"key": "61e3f3acc701b12d", "num": 0, "den": 1, "tokens": 530, "gt": "2", "pred": "\\frac{1}{3}"}
+{"key": "2882fee36344d35b", "num": 0, "den": 1, "tokens": 476, "gt": "\\frac{448}{15625}", "pred": "\\frac{56}{1969}"}
+{"key": "dea33d4e0b0578df", "num": 0, "den": 1, "tokens": 445, "gt": "1 \\pm \\sqrt{19}", "pred": "\\frac{38}{15}.\n\\)\n</reasoning>\n<answer>\n\\boxed{\\frac{38}{15}}\n</answer><|eot_id|><|endoftext|>"}
+{"key": "f925f6df0ee52bff", "num": 0, "den": 1, "tokens": 449, "gt": "145^\\circ", "pred": "505"}
+{"key": "03d0e938db5c217d", "num": 0, "den": 1, "tokens": 465, "gt": "40", "pred": "24"}
+{"key": "3537df3af9577dbc", "num": 1, "den": 1, "tokens": 503, "gt": "2", "pred": "2"}
+{"key": "10f68ffb91815be4", "num": 0, "den": 1, "tokens": 511, "gt": "13", "pred": "9"}
+{"key": "8742f7270be3a15c", "num": 0, "den": 1, "tokens": 233, "gt": "2", "pred": "4"}
+{"key": "377d638e7a1c0dd9", "num": 0, "den": 1, "tokens": 470, "gt": "\\text{even}", "pred": "\\text{odd}"}
+{"key": "48faee99209971de", "num": 1, "den": 1, "tokens": 477, "gt": "\\frac{11}{2}", "pred": "\\frac{11}{2}"}
+{"key": "04ead2cbd144de8f", "num": 1, "den": 1, "tokens": 219, "gt": "36", "pred": "36"}
+{"key": "0d682d0026def0dc", "num": 0, "den": 1, "tokens": 169, "gt": "4", "pred": "3"}
+{"key": "107129b5cc152de4", "num": 0, "den": 1, "tokens": 349, "gt": "64", "pred": "205"}
+{"key": "03bd0ad8f909fadc", "num": 0, "den": 1, "tokens": 496, "gt": "13", "pred": "6"}
+{"key": "ed7cecebab967a20", "num": 1, "den": 1, "tokens": 248, "gt": "(15,-29)", "pred": "(15, -29)"}
+{"key": "20a76a16a410fbbd", "num": 1, "den": 1, "tokens": 231, "gt": "11", "pred": "11"}
+{"key": "80bcfd4b4ef8e51b", "num": 0, "den": 1, "tokens": 520, "gt": "8", "pred": "16"}
+{"key": "fd07517949a43f1f", "num": 0, "den": 1, "tokens": 538, "gt": "30^\\circ", "pred": "180"}
+{"key": "d9517d3fcc4243b2", "num": 1, "den": 1, "tokens": 383, "gt": "18", "pred": "18"}
+{"key": "0dbf5bc495eb76ab", "num": 0, "den": 1, "tokens": 392, "gt": "-\\sqrt{3}", "pred": "1 + 2\\sqrt{2}"}
+{"key": "d20239fb513f9f95", "num": 0, "den": 1, "tokens": 476, "gt": "19", "pred": "2"}
+{"key": "5e6dc5f71134505e", "num": 1, "den": 1, "tokens": 438, "gt": "350", "pred": "350"}
+{"key": "1f9212e9b76299b9", "num": 0, "den": 1, "tokens": 414, "gt": ".0000672", "pred": "0.000667"}
+{"key": "e50d15554e97ab05", "num": 1, "den": 1, "tokens": 281, "gt": "3", "pred": "3"}
+{"key": "266a7c928ff78b07", "num": 0, "den": 1, "tokens": 541, "gt": "(2,\\infty)", "pred": "\\{\\frac{7}{2}\\}"}
+{"key": "e83951c8e47478ba", "num": 0, "den": 1, "tokens": 469, "gt": "6", "pred": "1.232"}
+{"key": "792e5779b3f37bff", "num": 1, "den": 1, "tokens": 436, "gt": "30", "pred": "30"}
+{"key": "72e3ccff3cc7498f", "num": 1, "den": 1, "tokens": 150, "gt": "1600", "pred": "1600"}
+{"key": "92a568282c53158c", "num": 1, "den": 1, "tokens": 336, "gt": "40", "pred": "40"}
+{"key": "5892f2e5495000ba", "num": 0, "den": 1, "tokens": 522, "gt": "0", "pred": "64"}
+{"key": "78e4298d9c8a700d", "num": 0, "den": 1, "tokens": 367, "gt": "1", "pred": "3"}
+{"key": "499472d840b19806", "num": 1, "den": 1, "tokens": 350, "gt": "56", "pred": "56"}
+{"key": "0e25b6555704192c", "num": 0, "den": 1, "tokens": 482, "gt": "6", "pred": "\\frac{42}{7}"}
+{"key": "517b6664a0645c3f", "num": 1, "den": 1, "tokens": 303, "gt": "\\frac{16}{27}", "pred": "\\frac{16}{27}"}
+{"key": "9e6ce2e48d7ad6e9", "num": 0, "den": 1, "tokens": 456, "gt": "\\frac{9}{256}", "pred": "\\frac{1}{16}"}
+{"key": "7273fbaece443198", "num": 0, "den": 1, "tokens": 509, "gt": "288 \\pi", "pred": "6"}
+{"key": "f833c2733cbdbff3", "num": 0, "den": 1, "tokens": 436, "gt": "\\frac{1997}{2}", "pred": "0"}
+{"key": "3cec7a9a2bd3d28a", "num": 0, "den": 1, "tokens": 519, "gt": "12", "pred": "3"}
+{"key": "22067f6b8fe197e6", "num": 0, "den": 1, "tokens": 461, "gt": "116", "pred": "128"}
+{"key": "589a4ffafe23bbdf", "num": 1, "den": 1, "tokens": 462, "gt": "8", "pred": "8"}
+{"key": "d44fbc8bfe4c3e6f", "num": 0, "den": 1, "tokens": 618, "gt": "\\begin{pmatrix} -1 & 0 \\\\ 0 & -1 \\end{pmatrix}", "pred": "\\begin{pmatrix} -4 & 19 \\\\ 10 & -3 \\end{pmatrix}"}
+{"key": "fc8050f159f4f55b", "num": 0, "den": 1, "tokens": 457, "gt": "81", "pred": "144"}
+{"key": "1e5e859b59e0f8f5", "num": 0, "den": 1, "tokens": 264, "gt": "\\frac{8}{21}", "pred": "\\frac{4}{21}"}
+{"key": "176e3ed4b815530c", "num": 0, "den": 1, "tokens": 507, "gt": "120^\\circ", "pred": "60"}
+{"key": "363a7010d154d460", "num": 0, "den": 1, "tokens": 274, "gt": "1\\frac{4}{5}", "pred": "6"}
+{"key": "11cb9dc4266bf2f6", "num": 1, "den": 1, "tokens": 207, "gt": "1", "pred": "1"}
+{"key": "1a34d92edff52804", "num": 0, "den": 1, "tokens": 426, "gt": "1030", "pred": "70"}
+{"key": "fbfbcf589981fb75", "num": 0, "den": 1, "tokens": 403, "gt": "11", "pred": "15"}
+{"key": "edbd4d3452171b29", "num": 0, "den": 1, "tokens": 426, "gt": "8", "pred": "4"}
+{"key": "11d9c15a4ba46063", "num": 0, "den": 1, "tokens": 538, "gt": "3 \\pm 2 \\sqrt{2}", "pred": "-\\frac{\\sqrt{2}}{2}, \\, \\frac{\\sqrt{2}}{2}"}
+{"key": "25f734b1d9feb34f", "num": 0, "den": 1, "tokens": 544, "gt": "7", "pred": "\\frac{13}{\n}"}
+{"key": "fcbd1f2c07e57350", "num": 0, "den": 1, "tokens": 421, "gt": "898", "pred": "680"}
+{"key": "447184f77ab523bc", "num": 0, "den": 1, "tokens": 516, "gt": "\\text{(B)}", "pred": "\\textbf{(E)}"}
+{"key": "13871495fda7761a", "num": 0, "den": 1, "tokens": 365, "gt": "12", "pred": "28"}
+{"key": "4b8657f1badb03c6", "num": 0, "den": 1, "tokens": 440, "gt": "9", "pred": "3\\sqrt{10}"}
+{"key": "b2f6a4c05c0514e4", "num": 0, "den": 1, "tokens": 473, "gt": "1+2\\sqrt{3}", "pred": " 3\\sqrt{3}"}
+{"key": "16eacee69ec48608", "num": 1, "den": 1, "tokens": 337, "gt": "(5,\\infty)", "pred": "(5, \\infty)"}
+{"key": "ec4db2dc201fe732", "num": 0, "den": 1, "tokens": 471, "gt": "12", "pred": "22"}
+{"key": "3ecf01af980c7168", "num": 0, "den": 1, "tokens": 489, "gt": "-\\frac{24}{25}", "pred": "\\frac{7}{25}"}
+{"key": "8850ba524ca585ae", "num": 0, "den": 1, "tokens": 501, "gt": "120", "pred": "100"}
+{"key": "de71c55510316afc", "num": 0, "den": 1, "tokens": 547, "gt": "3", "pred": "2"}
+{"key": "b0d1eb06b28d5d9b", "num": 0, "den": 1, "tokens": 481, "gt": "2", "pred": "\\frac{1}{3}"}
+{"key": "c897afcaa5a40b1a", "num": 1, "den": 1, "tokens": 222, "gt": "26000", "pred": "26000"}
+{"key": "520807a1288ad3ed", "num": 0, "den": 1, "tokens": 620, "gt": "55^\\circ", "pred": "59^\\circ"}
+{"key": "5809aebf6758e0bc", "num": 1, "den": 1, "tokens": 451, "gt": "5", "pred": "5"}
+{"key": "4b4fce2600e59800", "num": 0, "den": 1, "tokens": 385, "gt": "4495", "pred": "4455"}
+{"key": "a8b3a8191b02b1bd", "num": 0, "den": 1, "tokens": 487, "gt": "11 \\sqrt{5} + 11", "pred": "33"}
+{"key": "0eca4096d4aa0431", "num": 0, "den": 1, "tokens": 490, "gt": "(-\\sqrt{3}, \\sqrt{3})", "pred": "(-\\sqrt{2}, 0) \\cup (0, 1)"}
+{"key": "635f9a765673d759", "num": 1, "den": 1, "tokens": 378, "gt": "\\frac{7}{4}", "pred": "\\frac{7}{4}"}
+{"key": "0f76d0250411c218", "num": 0, "den": 1, "tokens": 485, "gt": "(1,-16,-4,43)", "pred": "(1, -4, -2, -5)"}
+{"key": "e8dfda600274f16f", "num": 1, "den": 1, "tokens": 334, "gt": "31", "pred": "31"}
+{"key": "d495d6a86a0a4629", "num": 0, "den": 1, "tokens": 472, "gt": "90^\\circ", "pred": "70"}
+{"key": "dda74d141661dc75", "num": 0, "den": 1, "tokens": 480, "gt": "(8,-2)", "pred": "(2, 4)"}
+{"key": "79aa66d941ab0cf8", "num": 0, "den": 1, "tokens": 477, "gt": "(0,9) \\cup (9,36)", "pred": "\n    x \\in ( -9, 0) \\cup (9, 36)\n"}
+{"key": "cc1e20f3925ac523", "num": 1, "den": 1, "tokens": 123, "gt": "15x - 80", "pred": "15x - 80"}
+{"key": "fc2594329c0dce85", "num": 0, "den": 1, "tokens": 313, "gt": "\\frac{11}{2}", "pred": "5.5"}
+{"key": "87289024fdae6c16", "num": 0, "den": 1, "tokens": 516, "gt": "\\sqrt{66}", "pred": "10"}
+{"key": "8cdc5d53db1a37f1", "num": 0, "den": 1, "tokens": 472, "gt": "2", "pred": "6"}
+{"key": "4073215c7e61b8c4", "num": 0, "den": 1, "tokens": 505, "gt": "\\frac{14}{3}", "pred": "\\frac{14}{5}"}
+{"key": "7884a203ededda55", "num": 1, "den": 1, "tokens": 316, "gt": "3", "pred": "3"}
+{"key": "a0f60e8a3878b0f3", "num": 0, "den": 1, "tokens": 586, "gt": "\\begin{pmatrix} 1/5 \\\\ -18/5 \\end{pmatrix}", "pred": "\\begin{pmatrix} -10 \\\\ 6 \\end{pmatrix}"}
+{"key": "c4524d9258179f51", "num": 0, "den": 1, "tokens": 454, "gt": "406", "pred": "575"}
+{"key": "9711264edd601aee", "num": 0, "den": 1, "tokens": 504, "gt": "\\frac{1}{8}", "pred": "\\frac{1}{2}"}
+{"key": "5910bba288ed0fdc", "num": 0, "den": 1, "tokens": 544, "gt": "\\begin{pmatrix} 16/49 \\\\ 48/49 \\\\ 24/49 \\end{pmatrix}", "pred": "\\begin{pmatrix} \\frac{8}{49} \\\\ \\frac{16}{13} \\\\ \\frac{8}{13} \\end{pmatrix}"}
+{"key": "5bb412a74f96b8ed", "num": 0, "den": 1, "tokens": 321, "gt": "600", "pred": "400"}
+{"key": "4b40b89b0aa07ce4", "num": 0, "den": 1, "tokens": 506, "gt": "64", "pred": "16"}
+{"key": "7870af7774260f1d", "num": 0, "den": 1, "tokens": 468, "gt": "331", "pred": "1984"}
+{"key": "77f981e2e35f9cf4", "num": 1, "den": 1, "tokens": 491, "gt": "4", "pred": "4"}
+{"key": "ddcdc0952e30b65e", "num": 0, "den": 1, "tokens": 332, "gt": "14", "pred": "-2u + 10"}
+{"key": "b62b8be91bf8071b", "num": 0, "den": 1, "tokens": 500, "gt": "\\frac{1}{2}", "pred": "\\frac{1}{4}"}
+{"key": "1fc38dc47abbd810", "num": 0, "den": 1, "tokens": 362, "gt": "44", "pred": "70"}
+{"key": "ffffab19159cbf85", "num": 0, "den": 1, "tokens": 294, "gt": "143", "pred": "138"}
+{"key": "47b7a3050eda2cca", "num": 0, "den": 1, "tokens": 486, "gt": "-2,1", "pred": "1, -1, -2, -7"}
+{"key": "daf0d831ee7c2f0a", "num": 0, "den": 1, "tokens": 291, "gt": "75^\\circ", "pred": "105"}
+{"key": "75de11298ffac2ac", "num": 0, "den": 1, "tokens": 492, "gt": "9", "pred": "12"}
+{"key": "d4d5610bba168888", "num": 1, "den": 1, "tokens": 275, "gt": "8", "pred": "8"}
+{"key": "dbd15555d3c80690", "num": 0, "den": 1, "tokens": 448, "gt": "137 \\frac{1}{2}", "pred": "287 \\frac{1}{2}"}
+{"key": "d5eb22b5e1b67bb4", "num": 1, "den": 1, "tokens": 458, "gt": "200", "pred": "200"}
+{"key": "180c7da79e61efa0", "num": 0, "den": 1, "tokens": 476, "gt": "1", "pred": "0"}
+{"key": "d8ce1f5e09a192d1", "num": 0, "den": 1, "tokens": 465, "gt": "10", "pred": "\\sqrt{327}"}
+{"key": "77e9f863e00f44bf", "num": 1, "den": 1, "tokens": 175, "gt": "\\$36", "pred": "36"}
+{"key": "4dc4e685baf34da0", "num": 1, "den": 1, "tokens": 612, "gt": "y = -2x", "pred": "y = -2x"}
+{"key": "eb388c6225cb3ea2", "num": 0, "den": 1, "tokens": 489, "gt": "\\frac{5}{13}", "pred": "\\dfrac{\\sqrt{5}}{5}"}
+{"key": "132ccc91312b8099", "num": 0, "den": 1, "tokens": 527, "gt": "p - q", "pred": "q - \\frac{1}{4}"}
+{"key": "1445c5222f3f661c", "num": 1, "den": 1, "tokens": 180, "gt": "42", "pred": "42"}
+{"key": "f8fea53ac19c6038", "num": 0, "den": 1, "tokens": 438, "gt": "4", "pred": "42"}
+{"key": "4d0a7c25254017c9", "num": 1, "den": 1, "tokens": 246, "gt": "5", "pred": "5"}
+{"key": "587ce7c495b9986d", "num": 0, "den": 1, "tokens": 517, "gt": "\\pi", "pred": "\\frac{2\\pi}{3}"}
+{"key": "b4de0adaf2566169", "num": 0, "den": 1, "tokens": 400, "gt": "13535", "pred": "13434"}
+{"key": "200d7c06d0e61bbb", "num": 0, "den": 1, "tokens": 510, "gt": "1,-2", "pred": "\\text{all positive integers}"}
+{"key": "0953bcef7e5bddf8", "num": 1, "den": 1, "tokens": 299, "gt": "225", "pred": "225"}
+{"key": "8bde87fb57e44738", "num": 0, "den": 1, "tokens": 445, "gt": "\\frac{243}{625}", "pred": "\\frac{9}{5}"}
+{"key": "c105741075557d16", "num": 0, "den": 1, "tokens": 266, "gt": "72", "pred": "\nTo determine the minimum number of degrees a regular pentagon must be rotated about its center to coincide with its original position, we need to understand the properties of rotational symmetry of a regular pentagon.\n\nA regular pentagon has 5 sides and 5 equal angles angles. Each interior angle of a regular pentagon is calculated as:\n\\[\n\\frac{(5-2) \\times 180^\\circ}{5} = \\frac{3 \\times 180^\\circ}{5} = 108^\\circ\n\\]\n\nThe exterior angle of a regular pentagon is:\n\\[\n180^\\circ - 108^\\circ = 72^\\circ\n\\]\n\nA regular pentagon has rotational5-fold, meaning it can be rotated by any of the following angles and still coincide with itself:\n\\[\n0^\\circ, 72^\\circ, 144^\\circ, 216^\\circ, 288^\\circ\n\\]\n\nHowever, the smallest positive angle that brings the pentagon to its original position is:\n\\[\n72^\\circ\n\\]\n\nThus, the minimum number of degrees a regular pentagon must be rotated about its center to coincide with its original position is:\n\\[\n72\n\\]\n</reasoning>\n<answer>\n<boxed{72}\n</answer><|eot_id|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|>"}
+{"key": "273fed9bb890f86c", "num": 0, "den": 1, "tokens": 497, "gt": "17", "pred": "11"}
+{"key": "219f424e528c50b3", "num": 0, "den": 1, "tokens": 497, "gt": "2", "pred": "\\sqrt{3}"}
+{"key": "ef0f44a75f7f7e1e", "num": 1, "den": 1, "tokens": 254, "gt": "83", "pred": "83"}
+{"key": "5f35636c95249a6f", "num": 0, "den": 1, "tokens": 312, "gt": "-\\frac{\\pi}{6}", "pred": "\\frac{5\\pi}{6}"}
+{"key": "a026869bdca96d09", "num": 1, "den": 1, "tokens": 234, "gt": "16", "pred": "16"}
+{"key": "05ed094e6a707ccd", "num": 1, "den": 1, "tokens": 292, "gt": "-256", "pred": "-256"}
+{"key": "1b5a10156954436d", "num": 1, "den": 1, "tokens": 125, "gt": "1", "pred": "1"}
+{"key": "9fc1bdd88cdd8c8b", "num": 0, "den": 1, "tokens": 516, "gt": "-1", "pred": "2"}
+{"key": "0431d6ae56ac8eb2", "num": 1, "den": 1, "tokens": 282, "gt": "\\frac{3\\sqrt{3}}{4}", "pred": "\\frac{3\\sqrt{3}}{4}"}
+{"key": "a30e101178ed6c5c", "num": 1, "den": 1, "tokens": 186, "gt": "4", "pred": "4"}
+{"key": "eab05afa1d2ba890", "num": 1, "den": 1, "tokens": 457, "gt": "3", "pred": "3"}
+{"key": "466139f72eef1e21", "num": 0, "den": 1, "tokens": 295, "gt": "\\sqrt{5}", "pred": "\\sqrt{15}"}
+{"key": "6db41376e2a8e8e2", "num": 0, "den": 1, "tokens": 377, "gt": "21", "pred": "7"}
+{"key": "b5206617b3331878", "num": 0, "den": 1, "tokens": 467, "gt": "33", "pred": "35"}
+{"key": "5fda898ca460329c", "num": 1, "den": 1, "tokens": 119, "gt": "\\text{east}", "pred": "\\text{east}"}
+{"key": "9133f2ad0cc0d117", "num": 0, "den": 1, "tokens": 488, "gt": "850", "pred": "\\frac{5}{169}"}
+{"key": "26b57445d0ff1de4", "num": 1, "den": 1, "tokens": 229, "gt": "29", "pred": "29"}
+{"key": "f05c215750c6b657", "num": 0, "den": 1, "tokens": 473, "gt": "120^\\circ", "pred": "35^\\circ"}
+{"key": "a25f304751ef881e", "num": 1, "den": 1, "tokens": 212, "gt": "8000", "pred": "8000"}
+{"key": "202b6455bbc84a27", "num": 1, "den": 1, "tokens": 198, "gt": "3", "pred": "3"}
+{"key": "64210266443ed859", "num": 1, "den": 1, "tokens": 203, "gt": "6", "pred": "6"}
+{"key": "1e325b1209b01986", "num": 1, "den": 1, "tokens": 262, "gt": "-3", "pred": "-3"}
+{"key": "3ef308a2d629d405", "num": 0, "den": 1, "tokens": 598, "gt": "\\frac{3840}{289}", "pred": "24"}
+{"key": "09ae6a6e5bc086da", "num": 1, "den": 1, "tokens": 227, "gt": "120", "pred": "120"}
+{"key": "6892404fa2805484", "num": 1, "den": 1, "tokens": 268, "gt": "204_5", "pred": "204_5"}
+{"key": "3cd80a8faf92b3a6", "num": 1, "den": 1, "tokens": 139, "gt": "2", "pred": "2"}
+{"key": "28440218502919f7", "num": 0, "den": 1, "tokens": 501, "gt": "-2", "pred": "6 - 2\\sqrt{5}"}
+{"key": "86a8c6031f78dfa7", "num": 0, "den": 1, "tokens": 482, "gt": "49", "pred": "61"}
+{"key": "7fd71ef296a016ae", "num": 1, "den": 1, "tokens": 490, "gt": "\\frac{2}{21}", "pred": "\\frac{2}{21}"}
+{"key": "d58e2fee116e788e", "num": 0, "den": 1, "tokens": 462, "gt": "\\frac65", "pred": "\\frac{12}{10}"}
+{"key": "9023e1ecdb91c087", "num": 1, "den": 1, "tokens": 165, "gt": "6", "pred": "6"}
+{"key": "a9d75b770e0edb24", "num": 1, "den": 1, "tokens": 319, "gt": "\\frac{4}{9}", "pred": "\\frac{4}{9}"}
+{"key": "6c01a2483fd4829e", "num": 0, "den": 1, "tokens": 282, "gt": "12", "pred": "6"}
+{"key": "6fd4ee36e63aac6b", "num": 0, "den": 1, "tokens": 505, "gt": "4", "pred": "3"}
+{"key": "791f2dce23b98611", "num": 0, "den": 1, "tokens": 338, "gt": "30^\\circ", "pred": "60"}
+{"key": "e7f658e81ef538a8", "num": 1, "den": 1, "tokens": 506, "gt": "\\frac{\\sqrt{3}}{3}", "pred": "\\frac{\\sqrt{3}}{3}"}
+{"key": "45c8613c08f323b0", "num": 1, "den": 1, "tokens": 171, "gt": "1", "pred": "1"}
+{"key": "24ab7fe8316d72a0", "num": 0, "den": 1, "tokens": 454, "gt": "160", "pred": "140"}
+{"key": "050ada5459e8e31e", "num": 0, "den": 1, "tokens": 519, "gt": "4", "pred": "8"}
+{"key": "8d5424cc336d90ed", "num": 0, "den": 1, "tokens": 499, "gt": "6", "pred": "2"}
+{"key": "99356a8af5593313", "num": 0, "den": 1, "tokens": 473, "gt": "66", "pred": "21"}
+{"key": "9660a13b9c88ad87", "num": 0, "den": 1, "tokens": 582, "gt": "\\begin{pmatrix} -2 \\\\ -14 \\\\ -7 \\end{pmatrix}", "pred": "\n\\begin{pmatrix}\n-6 \\\\ -22 \\\\ -2\n\\end{pmatrix}\n"}
+{"key": "26ee65fbce36b2be", "num": 1, "den": 1, "tokens": 426, "gt": "16", "pred": "16"}
+{"key": "a41b4fe6b111558a", "num": 0, "den": 1, "tokens": 522, "gt": "2", "pred": "1"}
+{"key": "60b8fe2630b9ea3b", "num": 0, "den": 1, "tokens": 492, "gt": "11,\\! 111,\\! 111,\\! 100", "pred": "0"}
+{"key": "0ad4b2881cef35b6", "num": 0, "den": 1, "tokens": 459, "gt": "900", "pred": "225"}
+{"key": "a572f6d6c42965d4", "num": 0, "den": 1, "tokens": 469, "gt": "11", "pred": "27"}
+{"key": "f0a2a1584fa7a257", "num": 1, "den": 1, "tokens": 264, "gt": "90", "pred": "90"}
+{"key": "3ad850bb7f47c68c", "num": 0, "den": 1, "tokens": 544, "gt": "30^\\circ", "pred": "148.78"}
+{"key": "a4377f28df7569ae", "num": 0, "den": 1, "tokens": 437, "gt": "22", "pred": "128"}
+{"key": "fa12546473457158", "num": 0, "den": 1, "tokens": 480, "gt": "17", "pred": "89"}
+{"key": "eb6c53f49e0f7327", "num": 0, "den": 1, "tokens": 487, "gt": "-13x+3", "pred": "-5"}
+{"key": "15baca838a2e94f2", "num": 0, "den": 1, "tokens": 403, "gt": "17", "pred": "22"}
+{"key": "9a16b12e7271ada4", "num": 1, "den": 1, "tokens": 266, "gt": "\\frac{1}{8}", "pred": "\\frac{1}{8}"}
+{"key": "c2c2cdf80bd9629a", "num": 0, "den": 1, "tokens": 354, "gt": "864 \\mbox{ inches}^2", "pred": "864"}
+{"key": "dce8a386815e9a4f", "num": 1, "den": 1, "tokens": 190, "gt": "76^\\circ", "pred": "76"}
+{"key": "5166c177c86967c6", "num": 0, "den": 1, "tokens": 298, "gt": "4005", "pred": "8005"}
+{"key": "3524028311d92d5c", "num": 1, "den": 1, "tokens": 286, "gt": "6", "pred": "6"}
+{"key": "872c81fa407cbbcc", "num": 0, "den": 1, "tokens": 245, "gt": "1250", "pred": "7500"}
+{"key": "9b0a1e77ce005169", "num": 0, "den": 1, "tokens": 364, "gt": "\\sqrt{53}", "pred": "3\\sqrt{17}"}
+{"key": "7d3bc6635a5265fa", "num": 0, "den": 1, "tokens": 484, "gt": "36^\\circ", "pred": "72^\\circ"}
+{"key": "e3ffd51e8f27bffd", "num": 0, "den": 1, "tokens": 470, "gt": "440", "pred": "288"}
+{"key": "9dea8e26694c5980", "num": 0, "den": 1, "tokens": 506, "gt": "16", "pred": "4"}
+{"key": "bc360c7f562283db", "num": 0, "den": 1, "tokens": 444, "gt": "\\left(\\frac{3}{5},\\frac{8}{3}\\right]", "pred": "\\left[ \\frac{6}{9}, \\frac{32}{9} \\right]"}
+{"key": "ee19737f3956758b", "num": 1, "den": 1, "tokens": 459, "gt": "103", "pred": "103"}
+{"key": "b3126c9815625aa4", "num": 1, "den": 1, "tokens": 453, "gt": "5.4 \\text{ cents}", "pred": "5.4"}
+{"key": "de134c19333bc74d", "num": 1, "den": 1, "tokens": 264, "gt": "\\frac9{19}", "pred": "\\frac{9}{19}"}
+{"key": "ec243f6a8b19eb38", "num": 0, "den": 1, "tokens": 494, "gt": "14", "pred": "12"}
+{"key": "3f2737fb48a68792", "num": 1, "den": 1, "tokens": 397, "gt": "12\\pi", "pred": "12\\pi"}
+{"key": "f1a6dcf5d319d487", "num": 0, "den": 1, "tokens": 454, "gt": "0", "pred": "6"}
+{"key": "93203b721c3521df", "num": 1, "den": 1, "tokens": 352, "gt": "10", "pred": "10"}
+{"key": "ca91f3af16bd3f37", "num": 0, "den": 1, "tokens": 471, "gt": "4", "pred": "5"}
+{"key": "071117063dbfff0d", "num": 1, "den": 1, "tokens": 188, "gt": "4", "pred": "4"}
+{"key": "b265a8259e91252e", "num": 0, "den": 1, "tokens": 264, "gt": "3", "pred": "1"}
+{"key": "9caf4644a48f1f66", "num": 1, "den": 1, "tokens": 324, "gt": "6", "pred": "6"}
+{"key": "823755f9b9f3a699", "num": 0, "den": 1, "tokens": 241, "gt": "-2", "pred": "0"}
+{"key": "7e2a901456994646", "num": 1, "den": 1, "tokens": 176, "gt": "1", "pred": "1"}
+{"key": "686c4d81e9aee4bd", "num": 0, "den": 1, "tokens": 365, "gt": "10080", "pred": "8"}
+{"key": "d9ed3a14aede1409", "num": 1, "den": 1, "tokens": 413, "gt": "480", "pred": "480"}
+{"key": "31098adfbf1c7217", "num": 1, "den": 1, "tokens": 488, "gt": "4", "pred": "4"}
+{"key": "079d3236063eb49b", "num": 0, "den": 1, "tokens": 472, "gt": "16 \\sqrt{3}", "pred": "\\frac{15\\sqrt{3}}{3}"}
+{"key": "d783aff12949b12c", "num": 0, "den": 1, "tokens": 423, "gt": "8", "pred": "5"}
+{"key": "e5a6788b6ab42930", "num": 0, "den": 1, "tokens": 470, "gt": "21", "pred": "181.92"}
+{"key": "3c15fa1b1a1eab98", "num": 0, "den": 1, "tokens": 416, "gt": "1+2i", "pred": "\\frac{1}{5} + \\frac{2}{5}i"}
+{"key": "a40e1e11a4d87aa7", "num": 1, "den": 1, "tokens": 454, "gt": "6", "pred": "6"}
+{"key": "0b50707d25e761eb", "num": 0, "den": 1, "tokens": 507, "gt": "\\frac{1}{2}", "pred": "\\frac{1}{9}"}
+{"key": "a02a263d8214046b", "num": 1, "den": 1, "tokens": 445, "gt": "22", "pred": "22"}
+{"key": "be1cfd595edce3fd", "num": 1, "den": 1, "tokens": 334, "gt": "\\frac{\\sqrt{21}}{5}", "pred": "\\frac{\\sqrt{21}}{5}"}
+{"key": "16e2d54365f87d4c", "num": 0, "den": 1, "tokens": 504, "gt": "\\frac 34", "pred": "\\frac{80}{45}"}
+{"key": "4baa8df34946ec74", "num": 1, "den": 1, "tokens": 170, "gt": "23", "pred": "23"}
+{"key": "4e8fd371e5152fdf", "num": 0, "den": 1, "tokens": 513, "gt": "\\frac{13}{4}", "pred": "2"}
+{"key": "e771c0f6f7d62cbb", "num": 1, "den": 1, "tokens": 185, "gt": "60", "pred": "60"}
+{"key": "51ce7e31612e8142", "num": 0, "den": 1, "tokens": 488, "gt": "2 \\sqrt{5}", "pred": "2\\sqrt{101}"}
+{"key": "4a5dd6bb3548a278", "num": 1, "den": 1, "tokens": 136, "gt": "5r^5", "pred": "5r^5"}
+{"key": "29094059efd7566b", "num": 0, "den": 1, "tokens": 464, "gt": "-2", "pred": "-12"}
+{"key": "0a659d4e3c2f3603", "num": 0, "den": 1, "tokens": 545, "gt": "27", "pred": "6"}
+{"key": "d82946399e387d4a", "num": 0, "den": 1, "tokens": 505, "gt": "3R^2", "pred": "R^2 + b^2 + c^2 - a^2"}
+{"key": "483234c9b1106ef8", "num": 0, "den": 1, "tokens": 474, "gt": "50", "pred": "25"}
+{"key": "a7db279c9dccccc2", "num": 0, "den": 1, "tokens": 356, "gt": ".35625", "pred": "0.76"}
+{"key": "b42e892e7b556ce1", "num": 0, "den": 1, "tokens": 424, "gt": "3", "pred": "33"}
+{"key": "146bd00f1a660f27", "num": 1, "den": 1, "tokens": 285, "gt": "550", "pred": "550"}
+{"key": "8fc9ac2833598af9", "num": 0, "den": 1, "tokens": 510, "gt": "15", "pred": "8"}
+{"key": "509cd5114853b0bd", "num": 1, "den": 1, "tokens": 264, "gt": "47", "pred": "47"}
+{"key": "ce3fb966ad005362", "num": 1, "den": 1, "tokens": 362, "gt": "10", "pred": "10"}
+{"key": "a7e6ff691166139f", "num": 1, "den": 1, "tokens": 117, "gt": "0", "pred": "0"}
+{"key": "56a52df3f3b2d6e6", "num": 0, "den": 1, "tokens": 452, "gt": "12", "pred": "17"}
+{"key": "6c960d434a865c9a", "num": 1, "den": 1, "tokens": 212, "gt": "121", "pred": "121"}
+{"key": "11eccbcdf93667d6", "num": 1, "den": 1, "tokens": 157, "gt": "25", "pred": "25"}
+{"key": "c6c1cf30ebc79cb0", "num": 1, "den": 1, "tokens": 495, "gt": "7", "pred": "7"}
+{"key": "5646b7dfed9be702", "num": 0, "den": 1, "tokens": 462, "gt": "2", "pred": "0"}
+{"key": "daa1321e7e138833", "num": 0, "den": 1, "tokens": 482, "gt": "8n^2 + 4n + 1", "pred": "n^4"}
+{"key": "6d4997bce2ba01b4", "num": 0, "den": 1, "tokens": 491, "gt": "13", "pred": "12"}
+{"key": "f6ba5b416cd836c4", "num": 0, "den": 1, "tokens": 469, "gt": "15", "pred": "-30"}
+{"key": "927e536a442f71ea", "num": 0, "den": 1, "tokens": 518, "gt": "20", "pred": "30"}
+{"key": "1c372a5932f763d1", "num": 0, "den": 1, "tokens": 229, "gt": "\\frac{7}{2}", "pred": "2 \\sqrt{2}"}
+{"key": "9b436200a99c9aab", "num": 0, "den": 1, "tokens": 499, "gt": "\\frac{14}{3}", "pred": "\\frac{5}{3}"}
+{"key": "ec89d4bdef0853f9", "num": 0, "den": 1, "tokens": 465, "gt": "27", "pred": "216"}
+{"key": "80588242999ef2fa", "num": 0, "den": 1, "tokens": 405, "gt": "2220", "pred": "240"}
+{"key": "494093d1ea6992b0", "num": 0, "den": 1, "tokens": 280, "gt": "\\sqrt{51}", "pred": "10"}
+{"key": "f3d3f738df973e4e", "num": 1, "den": 1, "tokens": 494, "gt": "28", "pred": "28"}
+{"key": "63858bb41b47094e", "num": 1, "den": 1, "tokens": 458, "gt": "5", "pred": "5"}
+{"key": "e65add2f9a89a146", "num": 0, "den": 1, "tokens": 382, "gt": "144", "pred": "60"}
+{"key": "90c7950b71d0badf", "num": 1, "den": 1, "tokens": 362, "gt": "52_8", "pred": "52_8"}
+{"key": "53cf52c1ce218e3b", "num": 0, "den": 1, "tokens": 489, "gt": "-125", "pred": "-12.50"}
+{"key": "1ded653f88a8bb96", "num": 1, "den": 1, "tokens": 164, "gt": "2000", "pred": "2000"}
+{"key": "c43f1a50e9ce2a84", "num": 1, "den": 1, "tokens": 278, "gt": "4", "pred": "4"}
+{"key": "62673b728f62399c", "num": 1, "den": 1, "tokens": 522, "gt": "6", "pred": "6"}
+{"key": "85b0e9c04b81aec5", "num": 0, "den": 1, "tokens": 470, "gt": "203", "pred": "21"}
+{"key": "4b6a7099ebf6001d", "num": 1, "den": 1, "tokens": 67, "gt": "0.15", "pred": "0.15"}
+{"key": "317b54bc588f76da", "num": 0, "den": 1, "tokens": 162, "gt": "9901", "pred": "10000"}
+{"key": "497e4e62721eea31", "num": 0, "den": 1, "tokens": 550, "gt": "4", "pred": "\\sqrt{13}"}
+{"key": "0d9ed11a09af0bbf", "num": 1, "den": 1, "tokens": 260, "gt": "x^3+3x-6", "pred": "x^3 + 3x - 6"}
+{"key": "9301ee7265b1f5d7", "num": 1, "den": 1, "tokens": 275, "gt": "40_9", "pred": "40_9"}
+{"key": "42af4c4153818b79", "num": 1, "den": 1, "tokens": 524, "gt": "\\cot x", "pred": "\\cot x"}
+{"key": "9e2f004c3d3f13d3", "num": 0, "den": 1, "tokens": 482, "gt": "(-2,1)", "pred": "(1, -3)"}
+{"key": "64ae81f61c46895b", "num": 0, "den": 1, "tokens": 497, "gt": "\\frac{3}{2}", "pred": "\\frac{3}{5}"}
+{"key": "dcb58236b94c073f", "num": 1, "den": 1, "tokens": 184, "gt": "240", "pred": "240"}
+{"key": "4ffc36e3305b2b2a", "num": 0, "den": 1, "tokens": 156, "gt": "\\frac{3}{2}", "pred": "165"}
+{"key": "e5c3a86de17dc527", "num": 0, "den": 1, "tokens": 349, "gt": "80", "pred": "120"}
+{"key": "eb61705aa446735b", "num": 0, "den": 1, "tokens": 183, "gt": "2k+2", "pred": "2k"}
+{"key": "f62471517f5f71ce", "num": 0, "den": 1, "tokens": 304, "gt": "(a+5)(b+2)", "pred": "(b + 2)(a + 5)"}
+{"key": "00a62fe403a3fbcc", "num": 1, "den": 1, "tokens": 286, "gt": "\\frac43", "pred": "\\frac{4}{3}"}
+{"key": "28ecea54d45083f1", "num": 0, "den": 1, "tokens": 482, "gt": "504", "pred": "2016"}
+{"key": "502b27aff9d8bbf3", "num": 1, "den": 1, "tokens": 482, "gt": "-5", "pred": "-5"}
+{"key": "5b432d35c062fe8b", "num": 0, "den": 1, "tokens": 490, "gt": "81", "pred": "51"}
+{"key": "dbb3b58bc1026b78", "num": 1, "den": 1, "tokens": 342, "gt": "9", "pred": "9"}
+{"key": "7a777767004b7a86", "num": 0, "den": 1, "tokens": 470, "gt": "1+274i", "pred": "0"}
+{"key": "deda225b98b850d5", "num": 0, "den": 1, "tokens": 251, "gt": "13", "pred": "3"}
+{"key": "8d73228c7d42fc28", "num": 0, "den": 1, "tokens": 437, "gt": "16", "pred": "11 + 2\\sqrt{133}"}
+{"key": "f83c5c06e126d6a2", "num": 0, "den": 1, "tokens": 477, "gt": "\\frac{1}{3}", "pred": "\\frac{1}{5}"}
+{"key": "db4efa1e08170ca0", "num": 0, "den": 1, "tokens": 455, "gt": "28800", "pred": "577768000"}
+{"key": "d7a8b8ed3635f025", "num": 1, "den": 1, "tokens": 238, "gt": "\\frac{\\sqrt{3}}{3}", "pred": "\\frac{\\sqrt{3}}{3}"}
+{"key": "d3462b7bbaeef884", "num": 0, "den": 1, "tokens": 446, "gt": "1", "pred": "2"}
+{"key": "1aa6f056fa17f2ca", "num": 0, "den": 1, "tokens": 495, "gt": "2\\sqrt{113}", "pred": "2\\sqrt{2}"}
+{"key": "c2c45b8907881f30", "num": 0, "den": 1, "tokens": 404, "gt": "2107", "pred": "9627"}
+{"key": "e26d43b00471cbd4", "num": 1, "den": 1, "tokens": 468, "gt": "\\dfrac{17}{50}", "pred": "\\frac{17}{50}"}
+{"key": "a4785254f7dc8a5d", "num": 0, "den": 1, "tokens": 471, "gt": "\\frac{270}7\\text{ degrees}", "pred": "\\frac{270}{7}"}
+{"key": "ad93653d2793c633", "num": 0, "den": 1, "tokens": 476, "gt": "1736", "pred": "-64"}
+{"key": "e25b3512e005b5c7", "num": 1, "den": 1, "tokens": 401, "gt": "2", "pred": "2"}
+{"key": "c7eab154331fc117", "num": 1, "den": 1, "tokens": 291, "gt": "60", "pred": "60"}
+{"key": "90fe0f22f9075744", "num": 1, "den": 1, "tokens": 224, "gt": "1251", "pred": "1251"}
+{"key": "a9b80aa755761893", "num": 0, "den": 1, "tokens": 444, "gt": "7", "pred": "8"}
+{"key": "2a2caa2670b158fa", "num": 0, "den": 1, "tokens": 458, "gt": "\\frac{13}{18}", "pred": "\\frac{17}{36}"}
+{"key": "aec4d7066f5e2364", "num": 0, "den": 1, "tokens": 490, "gt": "\\frac{1}{4}", "pred": "\\frac{1}{6}"}
+{"key": "8879e5e8ce8429a4", "num": 0, "den": 1, "tokens": 229, "gt": "10,\\!080", "pred": "10080"}
+{"key": "18f85dd27be64de1", "num": 0, "den": 1, "tokens": 487, "gt": "\\frac{2}{3}", "pred": "\\frac{3}{4}"}
+{"key": "9a0aa65e65162ce2", "num": 0, "den": 1, "tokens": 461, "gt": "\\left( \\frac{3}{2}, -13 \\right)", "pred": "\\left( \\frac{3}{2}, -\\frac{26}{2} \\right)"}
+{"key": "b939c30d82fa05b0", "num": 1, "den": 1, "tokens": 486, "gt": "10", "pred": "10"}
+{"key": "9d107a6937f1094f", "num": 0, "den": 1, "tokens": 443, "gt": "110", "pred": "65"}
+{"key": "ec712dc05c4b40b3", "num": 1, "den": 1, "tokens": 271, "gt": "(-1,6)", "pred": "(-1, 6)"}
+{"key": "4e8467b257ec1d1b", "num": 0, "den": 1, "tokens": 501, "gt": "54", "pred": "96"}
+{"key": "ca85ceadd06a03cb", "num": 0, "den": 1, "tokens": 268, "gt": "3", "pred": "6"}
+{"key": "f24cd0927ad8da60", "num": 0, "den": 1, "tokens": 479, "gt": "\\frac{16}{5}", "pred": "4"}
+{"key": "46f6416ef9d011f2", "num": 1, "den": 1, "tokens": 453, "gt": "34", "pred": "34"}
+{"key": "4b9f52f519b18ea6", "num": 0, "den": 1, "tokens": 450, "gt": "-4", "pred": "\\{1, -4, -5, -4\\}"}
+{"key": "17f493fe7ff32fb9", "num": 0, "den": 1, "tokens": 440, "gt": "\\$32,\\!348", "pred": "25,333"}
+{"key": "c1fa9b8b973a9dcf", "num": 1, "den": 1, "tokens": 188, "gt": "8", "pred": "8"}
+{"key": "4cc8e25b4e033f1b", "num": 1, "den": 1, "tokens": 482, "gt": "13", "pred": "13"}
+{"key": "ba13f636f83f4051", "num": 0, "den": 1, "tokens": 480, "gt": "28", "pred": "1905"}
+{"key": "80d3bd397288699d", "num": 0, "den": 1, "tokens": 364, "gt": "16", "pred": "8"}
+{"key": "56c386810b18e143", "num": 1, "den": 1, "tokens": 158, "gt": "4", "pred": "4"}
+{"key": "1287932e224a5bd4", "num": 0, "den": 1, "tokens": 391, "gt": "\\dfrac{33}{100}", "pred": "\\frac{3}{10}"}
+{"key": "8b9184b782ab8a58", "num": 1, "den": 1, "tokens": 276, "gt": "10", "pred": "10"}
+{"key": "4f7857d9540ed2e6", "num": 0, "den": 1, "tokens": 482, "gt": "18+2\\pi", "pred": "27"}
+{"key": "6e7ab6fe8fd8d9bf", "num": 0, "den": 1, "tokens": 454, "gt": "255", "pred": "511"}
+{"key": "55e2619c2a092f35", "num": 0, "den": 1, "tokens": 450, "gt": "129", "pred": "645"}
+{"key": "0231a690d2bd7402", "num": 0, "den": 1, "tokens": 503, "gt": "\\frac{17}{21}", "pred": "\\frac{1}{7200}"}
+{"key": "3bb9abe5ac1ba9fe", "num": 1, "den": 1, "tokens": 255, "gt": "4", "pred": "4"}
+{"key": "1c60e9b9ac52a6e0", "num": 0, "den": 1, "tokens": 417, "gt": "58", "pred": "71"}
+{"key": "a12077971ce69405", "num": 0, "den": 1, "tokens": 594, "gt": "\\begin{pmatrix} -18 \\\\ -49 \\\\ 96 \\end{pmatrix}", "pred": "\\begin{pmatrix} 6 \\\\ -7 \\\\ 108 \\end{pmatrix}"}
+{"key": "b9c362a2b1e5bf08", "num": 0, "den": 1, "tokens": 389, "gt": "5", "pred": "6"}
+{"key": "39f0dbbc6eb6a046", "num": 0, "den": 1, "tokens": 486, "gt": "6", "pred": "\\infty"}
+{"key": "18439d379c2a71a2", "num": 0, "den": 1, "tokens": 428, "gt": "49", "pred": "\\frac{1}{50}"}
+{"key": "b6faae34f2820745", "num": 1, "den": 1, "tokens": 238, "gt": "(2,4)", "pred": "(2, 4)"}
+{"key": "8e25ec066be6a036", "num": 1, "den": 1, "tokens": 352, "gt": "\\frac{11+9a}{20}", "pred": "\\frac{11 + 9a}{20}"}
+{"key": "6f2fcb68d144b697", "num": 1, "den": 1, "tokens": 255, "gt": "-1", "pred": "-1"}
+{"key": "b3a6560f667423e6", "num": 0, "den": 1, "tokens": 441, "gt": "\\frac{9}{100}", "pred": "0.136"}
+{"key": "d4638a063a04d87c", "num": 1, "den": 1, "tokens": 481, "gt": "1940", "pred": "1940"}
+{"key": "2d6458b54426ad1f", "num": 0, "den": 1, "tokens": 485, "gt": "-120", "pred": "120"}
+{"key": "c113b8b9714c67b3", "num": 1, "den": 1, "tokens": 254, "gt": "4343_6", "pred": "4343_6"}
+{"key": "4c071fd51f608486", "num": 1, "den": 1, "tokens": 290, "gt": "2", "pred": "2"}
+{"key": "5e44c5796fde6aa1", "num": 0, "den": 1, "tokens": 231, "gt": "66", "pred": "1023"}
+{"key": "e9c5f4baf5004433", "num": 1, "den": 1, "tokens": 313, "gt": "4", "pred": "4"}
+{"key": "fe457241c5d80e56", "num": 0, "den": 1, "tokens": 449, "gt": "81", "pred": "31"}
+{"key": "d4787ced47d34a12", "num": 0, "den": 1, "tokens": 485, "gt": "\\text{ellipse}", "pred": "\\text{parabola}"}
+{"key": "7552f206fa20fcf1", "num": 1, "den": 1, "tokens": 257, "gt": "\\frac14", "pred": "\\frac{1}{4}"}
+{"key": "599032217274535f", "num": 1, "den": 1, "tokens": 428, "gt": "4", "pred": "4"}
+{"key": "974ef4d0d30a1a5b", "num": 1, "den": 1, "tokens": 299, "gt": "-41", "pred": "-41"}
+{"key": "1049153c9b8529af", "num": 1, "den": 1, "tokens": 181, "gt": "4", "pred": "4"}
+{"key": "d6c146ccd9e6c7af", "num": 0, "den": 1, "tokens": 451, "gt": "3", "pred": "4"}
+{"key": "5072df52160646e9", "num": 0, "den": 1, "tokens": 449, "gt": "\\frac{20000}{\\pi}", "pred": "10000"}
+{"key": "1c0cd7b9a31b5099", "num": 1, "den": 1, "tokens": 484, "gt": "11", "pred": "11"}
+{"key": "15bd713bace1a36b", "num": 0, "den": 1, "tokens": 507, "gt": "12", "pred": "80"}
+{"key": "0dd7c661e4e53bfb", "num": 0, "den": 1, "tokens": 488, "gt": "-\\frac{3}{8}", "pred": "0"}
+{"key": "7496cb34d9cc0f10", "num": 0, "den": 1, "tokens": 481, "gt": "\\text{Navin}", "pred": "\\text{Ian}"}
+{"key": "5f6c9a0f425f6652", "num": 0, "den": 1, "tokens": 408, "gt": "1 - 12i", "pred": "-6 - 2i"}
+{"key": "817df97ed5e94bc9", "num": 0, "den": 1, "tokens": 242, "gt": "0", "pred": "12"}
+{"key": "33c43cdb9143602c", "num": 0, "den": 1, "tokens": 481, "gt": "6", "pred": "0"}
+{"key": "21c9698bfe287d2f", "num": 1, "den": 1, "tokens": 465, "gt": "10", "pred": "10"}
+{"key": "07a8801ee2f32680", "num": 1, "den": 1, "tokens": 451, "gt": "2\\sqrt{5}", "pred": "2\\sqrt{5}"}
+{"key": "6412b30aae6a05c6", "num": 0, "den": 1, "tokens": 514, "gt": "\\{1\\pm\\sqrt{5},-2\\}", "pred": "\\{-2, 0, 2\\}"}
+{"key": "6f053503a1f42b8b", "num": 1, "den": 1, "tokens": 340, "gt": "6\\sqrt{2}", "pred": "6\\sqrt{2}"}
+{"key": "ad13a6bbfe2402c0", "num": 1, "den": 1, "tokens": 63, "gt": "4.5", "pred": "4.5"}
+{"key": "0255b821bfbe1036", "num": 1, "den": 1, "tokens": 490, "gt": "32", "pred": "32"}
+{"key": "371f483d9576bf81", "num": 0, "den": 1, "tokens": 234, "gt": "4", "pred": "3"}
+{"key": "1066e3926e5df26e", "num": 1, "den": 1, "tokens": 227, "gt": "256", "pred": "256"}
+{"key": "77116f5b3a05e474", "num": 0, "den": 1, "tokens": 404, "gt": "8", "pred": "9"}
+{"key": "fe416f8b031e2eb5", "num": 1, "den": 1, "tokens": 420, "gt": "64", "pred": "64"}
+{"key": "39a42926b399d126", "num": 0, "den": 1, "tokens": 569, "gt": "y = 2x + 3", "pred": "y = 13x + 3"}
+{"key": "455c91afb2d7f941", "num": 0, "den": 1, "tokens": 466, "gt": "41", "pred": "35"}
+{"key": "1d4ed7e95705ed51", "num": 1, "den": 1, "tokens": 255, "gt": "59", "pred": "59"}
+{"key": "2c073a9618bdd731", "num": 0, "den": 1, "tokens": 511, "gt": "8 \\pi", "pred": "6 \\"}
+{"key": "84c651da43aa7490", "num": 0, "den": 1, "tokens": 486, "gt": "27648", "pred": "15368"}
+{"key": "293c106e7088a26d", "num": 0, "den": 1, "tokens": 475, "gt": "3", "pred": "\\frac{1}{7257600}"}
+{"key": "a3d16eb7f217de8c", "num": 0, "den": 1, "tokens": 516, "gt": "\\frac{2}{1005}", "pred": "0"}
+{"key": "3db5044edc3dd438", "num": 0, "den": 1, "tokens": 456, "gt": "202", "pred": "1104"}
+{"key": "4d837d6d273a65f1", "num": 1, "den": 1, "tokens": 185, "gt": "216", "pred": "216"}
+{"key": "70cfc73ae5572824", "num": 1, "den": 1, "tokens": 480, "gt": "14", "pred": "14"}
+{"key": "a3c52521371b74d8", "num": 0, "den": 1, "tokens": 509, "gt": "\\frac{1}{4}", "pred": "0"}
+{"key": "775b0f509564e372", "num": 0, "den": 1, "tokens": 475, "gt": "-1", "pred": "0"}
+{"key": "4d41b727dd5a3bbc", "num": 0, "den": 1, "tokens": 382, "gt": "9", "pred": "12"}
+{"key": "9c241b09667aa5a3", "num": 0, "den": 1, "tokens": 508, "gt": "90^\\circ", "pred": "135"}
+{"key": "1d60abea71d403d8", "num": 0, "den": 1, "tokens": 278, "gt": "\\frac{3}{56}", "pred": "\\frac{8}{63}"}
+{"key": "da4c34565d50744e", "num": 0, "den": 1, "tokens": 516, "gt": "6 - 5i", "pred": "2 + \\frac{\\sqrt{2}}{2} - 3 - \\frac{\\sqrt{2}}{2})"}
+{"key": "95403915cabed472", "num": 0, "den": 1, "tokens": 507, "gt": "3", "pred": "1"}
+{"key": "269f34574f152fa4", "num": 0, "den": 1, "tokens": 473, "gt": "x=5", "pred": "-1, 5"}
+{"key": "c43a7f4a4a5b570c", "num": 1, "den": 1, "tokens": 369, "gt": "78", "pred": "78"}
+{"key": "85ca3e21fafcbe52", "num": 0, "den": 1, "tokens": 425, "gt": "11\\sqrt2", "pred": "2\\sqrt{111}"}
+{"key": "54887c04169b75f0", "num": 1, "den": 1, "tokens": 384, "gt": "3", "pred": "3"}
+{"key": "1affaaac8bf85378", "num": 1, "den": 1, "tokens": 419, "gt": "23", "pred": "23"}
+{"key": "2b8c94d008c83a1c", "num": 0, "den": 1, "tokens": 446, "gt": "70 \\sqrt{2}", "pred": "100"}
+{"key": "4bd223c6f67640fb", "num": 0, "den": 1, "tokens": 486, "gt": "5", "pred": "7"}
+{"key": "b88b3bad067adc97", "num": 1, "den": 1, "tokens": 526, "gt": "x^5 - x^4 + x^3 - x^2 + x - 1", "pred": "x^5 - x^4 + x^3 - x^2 + x - 1"}
+{"key": "b335a71b37e51612", "num": 1, "den": 1, "tokens": 382, "gt": "3", "pred": "3"}
+{"key": "1ef76e0d107594fe", "num": 1, "den": 1, "tokens": 400, "gt": "5", "pred": "5"}
+{"key": "8e7bfe44f4321748", "num": 0, "den": 1, "tokens": 489, "gt": "10", "pred": "0"}
+{"key": "26529dd373ece4ac", "num": 1, "den": 1, "tokens": 268, "gt": "10", "pred": "10\\%"}
+{"key": "8691bc5f7ec14f6b", "num": 0, "den": 1, "tokens": 273, "gt": "2516_8", "pred": "5216_8"}
+{"key": "bef6cdee7fc1a38b", "num": 1, "den": 1, "tokens": 326, "gt": "\\frac{11}{36}", "pred": "\\frac{11}{36}"}
+{"key": "90a9fe38c549d184", "num": 1, "den": 1, "tokens": 205, "gt": "2", "pred": "2"}
+{"key": "3c6f2c30728c4b62", "num": 0, "den": 1, "tokens": 550, "gt": "2", "pred": "1"}
+{"key": "710df4d3df2ad68a", "num": 1, "den": 1, "tokens": 485, "gt": "1", "pred": "1"}
+{"key": "0f8bab66e2d67060", "num": 1, "den": 1, "tokens": 225, "gt": "1", "pred": "1"}
+{"key": "6c5ac263b109961f", "num": 0, "den": 1, "tokens": 570, "gt": "-4", "pred": "4"}
+{"key": "85f27061f8c95ad8", "num": 0, "den": 1, "tokens": 558, "gt": "\\begin{pmatrix} -1/3 \\\\ 2/3 \\\\ 5/3 \\end{pmatrix}", "pred": "\\begin{pmatrix} 2 \\\\ 1 \\\\ 0 \\end{pmatrix}"}
+{"key": "3381c472f10f14f4", "num": 0, "den": 1, "tokens": 503, "gt": "(3,4]", "pred": "2"}
+{"key": "930d2bc059fe23af", "num": 0, "den": 1, "tokens": 358, "gt": "9", "pred": "8"}
+{"key": "2d5be636e1e16836", "num": 1, "den": 1, "tokens": 324, "gt": "210", "pred": "210"}
+{"key": "ea255be4a468bbe2", "num": 0, "den": 1, "tokens": 274, "gt": "1260", "pred": "90720"}
+{"key": "1ab61aea61dd00e0", "num": 1, "den": 1, "tokens": 442, "gt": "-9", "pred": "-9"}
+{"key": "4d37c6f5c4c7aee7", "num": 0, "den": 1, "tokens": 493, "gt": "8", "pred": "\\frac{42}{3}"}
+{"key": "f786f251af13bbe7", "num": 0, "den": 1, "tokens": 241, "gt": "4210_{5}", "pred": "4214_5"}
+{"key": "19119f6fa2d63b90", "num": 0, "den": 1, "tokens": 485, "gt": "8", "pred": "90"}
+{"key": "3825aa59b21e622a", "num": 1, "den": 1, "tokens": 461, "gt": "9", "pred": "9"}
+{"key": "dd21ee90affaef4b", "num": 1, "den": 1, "tokens": 510, "gt": "1", "pred": "1"}
+{"key": "91762d0a7a8e96e8", "num": 1, "den": 1, "tokens": 512, "gt": "3 \\sqrt{5}", "pred": "3\\sqrt{5}"}
+{"key": "a8d2fc4e67de9bfd", "num": 0, "den": 1, "tokens": 501, "gt": "16", "pred": "12"}
+{"key": "63a00804ad2ff778", "num": 0, "den": 1, "tokens": 488, "gt": "144", "pred": "625"}
+{"key": "bf254ceeb7f299a0", "num": 1, "den": 1, "tokens": 323, "gt": "\\frac{1}{4}", "pred": "\\frac{1}{4}"}
+{"key": "d4725ee727117962", "num": 1, "den": 1, "tokens": 386, "gt": "3.21", "pred": "3.21"}
+{"key": "9fceef0d6f3f8d45", "num": 0, "den": 1, "tokens": 495, "gt": "-\\frac{35}{9}", "pred": "\\frac{107}{3}"}
+{"key": "adfc781cfa9cd3b7", "num": 1, "den": 1, "tokens": 213, "gt": "65", "pred": "65"}
+{"key": "276782a8ed964716", "num": 1, "den": 1, "tokens": 264, "gt": "\\frac{13}{15}", "pred": "\\frac{13}{15}"}
+{"key": "85390013da6e7c44", "num": 0, "den": 1, "tokens": 447, "gt": "3", "pred": "15"}
+{"key": "0b9b1663f7525b69", "num": 0, "den": 1, "tokens": 493, "gt": "5x - 7y + 11z + 4 = 0", "pred": "\n  -5x + 7y - 11z - 14 = 0\n"}
+{"key": "ef5b931137f03f10", "num": 1, "den": 1, "tokens": 531, "gt": "23", "pred": "23"}
+{"key": "bddbd9ae3479342d", "num": 1, "den": 1, "tokens": 346, "gt": "7", "pred": "7"}
+{"key": "9dcf33d5d47fe455", "num": 1, "den": 1, "tokens": 157, "gt": "0", "pred": "0"}
+{"key": "a94c86c5f23c0397", "num": 0, "den": 1, "tokens": 500, "gt": "24", "pred": "48"}
+{"key": "e62afaaf48179c91", "num": 1, "den": 1, "tokens": 337, "gt": "17", "pred": "17"}
+{"key": "a55655c46f7d0054", "num": 0, "den": 1, "tokens": 427, "gt": "12", "pred": "-1963"}
+{"key": "9351816b7fec3966", "num": 1, "den": 1, "tokens": 491, "gt": "28", "pred": "28"}
+{"key": "6921b593e7f35b93", "num": 0, "den": 1, "tokens": 251, "gt": "5", "pred": "125"}
+{"key": "e50009eedd9bd1dc", "num": 0, "den": 1, "tokens": 460, "gt": "2", "pred": "x + 2"}
+{"key": "a95ef2ffd5a95ab1", "num": 0, "den": 1, "tokens": 483, "gt": "\\frac{1}{2}", "pred": "\\frac{1}{9}"}
+{"key": "d5c446d8a26e9b79", "num": 0, "den": 1, "tokens": 200, "gt": "14", "pred": "8"}
+{"key": "9b7fc9841b239952", "num": 0, "den": 1, "tokens": 166, "gt": "\\text{(C)}", "pred": "\\text{C}"}
+{"key": "bbb2fb1b0fe2adad", "num": 1, "den": 1, "tokens": 500, "gt": "10", "pred": "10"}
+{"key": "bd2f02c4b00c012c", "num": 1, "den": 1, "tokens": 487, "gt": "\\frac 59", "pred": "\\frac{5}{9}"}
+{"key": "6581f3aa238d5fd3", "num": 0, "den": 1, "tokens": 497, "gt": "16", "pred": "14"}
+{"key": "a0fd0114dff8937b", "num": 1, "den": 1, "tokens": 298, "gt": "3", "pred": "3"}
+{"key": "9714e8bad576870c", "num": 0, "den": 1, "tokens": 397, "gt": "\\frac{10}{11}", "pred": "\\frac{3}{11}"}
+{"key": "deb0a42d6c617f41", "num": 0, "den": 1, "tokens": 324, "gt": "540", "pred": "6"}
+{"key": "77ed22513aa09bd1", "num": 0, "den": 1, "tokens": 472, "gt": "\\text{(E)}", "pred": "E"}
+{"key": "4624a19264c6cc0a", "num": 1, "den": 1, "tokens": 368, "gt": "22", "pred": "22"}
+{"key": "3541d81e09216fc6", "num": 0, "den": 1, "tokens": 438, "gt": "15", "pred": "12"}
+{"key": "3bf8c3fd12b4da5f", "num": 1, "den": 1, "tokens": 476, "gt": "180^\\circ", "pred": "180"}
+{"key": "50f139bac4d69bc4", "num": 0, "den": 1, "tokens": 435, "gt": "333", "pred": "853"}
+{"key": "fe4d0ff06249f283", "num": 1, "den": 1, "tokens": 180, "gt": "7", "pred": "7"}
+{"key": "68f36e8effd57c77", "num": 0, "den": 1, "tokens": 423, "gt": "7\\pi", "pred": "36\\pi"}
+{"key": "535a6a38d573bf4b", "num": 1, "den": 1, "tokens": 314, "gt": "1", "pred": "1"}
+{"key": "cf2883c85378a9b2", "num": 0, "den": 1, "tokens": 444, "gt": "36", "pred": "42000"}
+{"key": "0991f1334a5abfe7", "num": 1, "den": 1, "tokens": 343, "gt": "63", "pred": "63"}
+{"key": "99703c353bbe0c1c", "num": 0, "den": 1, "tokens": 494, "gt": "11", "pred": "7"}
+{"key": "d1020eebdf14e2bb", "num": 0, "den": 1, "tokens": 394, "gt": "63", "pred": "80"}
+{"key": "8d722ccbe4b4cda7", "num": 0, "den": 1, "tokens": 537, "gt": "28", "pred": "21"}
+{"key": "cedcd404b543884f", "num": 0, "den": 1, "tokens": 501, "gt": "(-\\infty, 0]", "pred": "(-1, 0]"}
+{"key": "c488babccd58ba6c", "num": 0, "den": 1, "tokens": 478, "gt": "3", "pred": "1"}
+{"key": "a2a41e574521a17c", "num": 1, "den": 1, "tokens": 417, "gt": "41", "pred": "41"}
+{"key": "e4c387605de32d8f", "num": 1, "den": 1, "tokens": 253, "gt": "-128", "pred": "-128"}
+{"key": "c69eab852185c7de", "num": 0, "den": 1, "tokens": 508, "gt": "\\frac{1}{3}", "pred": "\\frac{4}{\\pi^2}"}
+{"key": "d33c12f020174354", "num": 0, "den": 1, "tokens": 483, "gt": "15", "pred": "28"}
+{"key": "39db65e0314cd7f4", "num": 0, "den": 1, "tokens": 499, "gt": "\\frac{13}{6}", "pred": "\\dfrac{7}{2}"}
+{"key": "82f71e67f1c7d695", "num": 1, "den": 1, "tokens": 517, "gt": "3", "pred": "3"}
+{"key": "2f45157fea461358", "num": 0, "den": 1, "tokens": 495, "gt": "2k", "pred": "2ah + k"}
+{"key": "e9b8d59063102828", "num": 0, "den": 1, "tokens": 346, "gt": "58,500", "pred": "14125"}
+{"key": "d8b73964ff75de31", "num": 1, "den": 1, "tokens": 235, "gt": "6r^2-4r-24", "pred": "6r^2 - 4r - 24"}
+{"key": "f41fba43fceb7f3b", "num": 0, "den": 1, "tokens": 478, "gt": "\\frac{1}{16}", "pred": "16"}
+{"key": "8a823ad7664e14fc", "num": 0, "den": 1, "tokens": 492, "gt": "100", "pred": "4"}
+{"key": "da2507112b41e24a", "num": 0, "den": 1, "tokens": 484, "gt": "6", "pred": "4"}
+{"key": "934ee0aa720a9f89", "num": 0, "den": 1, "tokens": 479, "gt": "2", "pred": "-1"}
+{"key": "ad0f81b75c713006", "num": 1, "den": 1, "tokens": 260, "gt": "1", "pred": "1"}
+{"key": "4d902b903496fd05", "num": 0, "den": 1, "tokens": 478, "gt": "17", "pred": "3"}
+{"key": "6059b280a2a63929", "num": 0, "den": 1, "tokens": 471, "gt": "25", "pred": "12"}
+{"key": "c4e4dddd9949f85e", "num": 0, "den": 1, "tokens": 427, "gt": "12", "pred": "12^{\\text{th}}"}
+{"key": "a0515f27d7451d78", "num": 0, "den": 1, "tokens": 346, "gt": "x \\in [-2,7]", "pred": "\nTo solve the inequality \\(x^2 - 5x - 4 \\le 10\\), we first rewrite the equation as standard::\n\\[x^2 - 5x - 4 - 10 \\le 0\\]\n\\[x^2 - 5x - 14 \\le 0\\]\n\nNext, we solve the quadratic equation \\(x^2 - 5x - 14 = 0\\) using the quadratic formula \\(x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\\), where \\(a = 1\\), \\(b = -5\\), and \\(c = -14\\):\n\n\\[x = \\frac{5 \\pm \\sqrt{9+56}}{2}\\]\n\\[x = \\frac{5 \\pm \\sqrt{59}}{2}\\]\n\nThe roots are \\(x = \\frac{5 + \\sqrt{59}}{2}\\) and \\(x = \\frac{5 - \\sqrt{59}}{2}\\). These roots divide the real number line into three intervals: \\((-\\infty, \\frac{5 - \\sqrt{59}}{2})\\), \\(\\left(\\frac{5 - \\sqrt{59}}{2}, \\frac{5 + \\sqrt{59}}{2}\\right)\\), and \\(\\left(\\frac{5 + \\sqrt{59}}{2}, \\infty\\right)\\).\n\nWe need to test the sign of \\( quadratic \\(x^2 - 5x - 14\\) in each interval. determine where the inequality holds:\n\n<<\n<\n<<<|eot_id|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|>"}
+{"key": "392e7c910f531d90", "num": 1, "den": 1, "tokens": 216, "gt": "18", "pred": "18"}
+{"key": "aa8059020254fd33", "num": 0, "den": 1, "tokens": 512, "gt": "0", "pred": "5"}
+{"key": "c7d07468e1e05b5c", "num": 1, "den": 1, "tokens": 317, "gt": "4", "pred": "4"}
+{"key": "8562fe97bcbddca3", "num": 1, "den": 1, "tokens": 264, "gt": "326.5", "pred": "326.5"}
+{"key": "beba197ed4bb1c1e", "num": 0, "den": 1, "tokens": 437, "gt": "3", "pred": "2"}
+{"key": "969b67cf6969535a", "num": 0, "den": 1, "tokens": 396, "gt": "9", "pred": "\\boxed{\\boxed}"}
+{"key": "7c5ab5d8eca94911", "num": 0, "den": 1, "tokens": 367, "gt": "60", "pred": "10"}
+{"key": "006b69aee6d63f26", "num": 0, "den": 1, "tokens": 444, "gt": "9", "pred": "3"}
+{"key": "187859d33decf915", "num": 0, "den": 1, "tokens": 527, "gt": "\\begin{pmatrix} -7 \\\\ 16 \\\\ 5 \\end{pmatrix}", "pred": "\\begin{pmatrix} -11 \\\\ 42 \\\\ -25 \\end{pmatrix}"}
+{"key": "3bbbdf5c6bca81c3", "num": 0, "den": 1, "tokens": 457, "gt": "1440", "pred": "2007"}
+{"key": "8e2ebd53ea38ed5b", "num": 0, "den": 1, "tokens": 223, "gt": "29", "pred": "2.9"}
+{"key": "a8f06498eef9e9b0", "num": 0, "den": 1, "tokens": 417, "gt": "\\left[ \\frac{\\pi^2}{8}, \\frac{5 \\pi^2}{4} \\right]", "pred": "[0, 1]"}
+{"key": "8bb4b818a7523ad6", "num": 1, "den": 1, "tokens": 438, "gt": "(-\\infty, 2) \\cup (3, \\infty)", "pred": "(-\\infty, 2) \\cup (3, \\infty)"}
+{"key": "9480810b42623e64", "num": 0, "den": 1, "tokens": 495, "gt": "x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1", "pred": "x^8 + x^6 + 1"}
+{"key": "cf6d0c712e9a8582", "num": 0, "den": 1, "tokens": 205, "gt": "45", "pred": "81"}
+{"key": "bace2e2ae337ecb2", "num": 1, "den": 1, "tokens": 464, "gt": "9", "pred": "9"}
+{"key": "34c429454e058b71", "num": 0, "den": 1, "tokens": 356, "gt": "\\frac{639}{40}", "pred": "31.9"}
+{"key": "f4153d37a6b6b366", "num": 1, "den": 1, "tokens": 475, "gt": "6", "pred": "6"}
+{"key": "2302b8acba50d030", "num": 0, "den": 1, "tokens": 454, "gt": "\\$18.90", "pred": "58.00"}
+{"key": "0a4d1c2648b4824d", "num": 1, "den": 1, "tokens": 200, "gt": "2", "pred": "2"}
+{"key": "1b3f2302125a686e", "num": 0, "den": 1, "tokens": 321, "gt": "15\\mbox{ cm}^2", "pred": "15"}
+{"key": "bb1692e7af959704", "num": 0, "den": 1, "tokens": 243, "gt": "84", "pred": "80.7"}
+{"key": "c9032e8a67873007", "num": 0, "den": 1, "tokens": 482, "gt": "29", "pred": "7"}
+{"key": "6d3722d651ecae6f", "num": 0, "den": 1, "tokens": 474, "gt": "2", "pred": "144"}
+{"key": "3eb2c299b3f2865e", "num": 0, "den": 1, "tokens": 500, "gt": "\\frac{8}{15}", "pred": "4"}
+{"key": "5288e96f28a40a5b", "num": 1, "den": 1, "tokens": 456, "gt": "2", "pred": "2"}
+{"key": "765b6f043fc3041f", "num": 0, "den": 1, "tokens": 478, "gt": "64", "pred": "226"}
+{"key": "24e5353e3b4cec5c", "num": 0, "den": 1, "tokens": 509, "gt": "(2,12) \\cup (12,102)", "pred": "(2, 12)"}
+{"key": "2957e467d8e877c9", "num": 0, "den": 1, "tokens": 490, "gt": "106^\\circ", "pred": "74"}

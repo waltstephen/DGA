@@ -1,0 +1,18 @@
+{
+ "setups": {
+  "countdown_256": {
+   "model": "GSAI-ML/LLaDA-8B-Instruct",
+   "checkpoint": "runs/dga_countdown/ckpt-150",
+   "gen_length": 256,
+   "diffusion_steps": 128,
+   "block_length": 32,
+   "n": 256,
+   "files": [
+    "countdown_dga_countdown_ckpt-150_256_128_0_generations.json",
+    "countdown_dga_countdown_ckpt-150_256_128_1_generations.json",
+    "countdown_dga_countdown_ckpt-150_256_128_2_generations.json",
+    "countdown_dga_countdown_ckpt-150_256_128_3_generations.json"
+   ]
+  }
+ }
+}

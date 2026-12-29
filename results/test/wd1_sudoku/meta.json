@@ -1,0 +1,18 @@
+{
+ "setups": {
+  "sudoku_256": {
+   "model": "GSAI-ML/LLaDA-8B-Instruct",
+   "checkpoint": "runs/wd1_sudoku/checkpoint-7560",
+   "gen_length": 256,
+   "diffusion_steps": 128,
+   "block_length": 32,
+   "n": 256,
+   "files": [
+    "sudoku_wd1_sudoku_checkpoint-7560_256_128_0_generations.json",
+    "sudoku_wd1_sudoku_checkpoint-7560_256_128_1_generations.json",
+    "sudoku_wd1_sudoku_checkpoint-7560_256_128_2_generations.json",
+    "sudoku_wd1_sudoku_checkpoint-7560_256_128_3_generations.json"
+   ]
+  }
+ }
+}

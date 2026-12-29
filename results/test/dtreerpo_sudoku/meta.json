@@ -1,0 +1,18 @@
+{
+ "setups": {
+  "sudoku_256": {
+   "model": "GSAI-ML/LLaDA-8B-Instruct",
+   "checkpoint": "runs/dtreerpo_sudoku/checkpoint-5040",
+   "gen_length": 256,
+   "diffusion_steps": 128,
+   "block_length": 32,
+   "n": 256,
+   "files": [
+    "sudoku_dtreerpo_sudoku_checkpoint-5040_256_128_0_generations.json",
+    "sudoku_dtreerpo_sudoku_checkpoint-5040_256_128_1_generations.json",
+    "sudoku_dtreerpo_sudoku_checkpoint-5040_256_128_2_generations.json",
+    "sudoku_dtreerpo_sudoku_checkpoint-5040_256_128_3_generations.json"
+   ]
+  }
+ }
+}

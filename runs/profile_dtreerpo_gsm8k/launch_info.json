@@ -1,0 +1,18 @@
+{
+ "method": "dtreerpo",
+ "task": "gsm8k",
+ "gpus": "6,7",
+ "nproc": 2,
+ "port": 29975,
+ "rollouts_requested": 512,
+ "bf16_base": 1,
+ "grad_accum": 4,
+ "num_iterations": 12,
+ "virtual_gpus": 8,
+ "max_steps": 60,
+ "save_steps": 360,
+ "rollouts_per_step": 8.533333333333333,
+ "rollouts_total": 512,
+ "rollouts_per_checkpoint": 3072,
+ "self_distillation_T": 60
+}

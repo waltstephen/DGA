@@ -1,0 +1,17 @@
+{
+ "method": "d1",
+ "task": "countdown",
+ "gpus": "0,1,4,5",
+ "nproc": 4,
+ "port": 29657,
+ "rollouts_requested": 38400,
+ "bf16_base": 1,
+ "grad_accum": 4,
+ "num_iterations": 8,
+ "global_batch": 96,
+ "max_steps": 3200,
+ "save_steps": 248,
+ "rollouts_per_step": 12.0,
+ "rollouts_total": 38400,
+ "rollouts_per_checkpoint": 2976
+}

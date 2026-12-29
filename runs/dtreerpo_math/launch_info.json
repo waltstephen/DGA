@@ -1,0 +1,18 @@
+{
+ "method": "dtreerpo",
+ "task": "math",
+ "gpus": "0,1",
+ "nproc": 2,
+ "port": 29634,
+ "rollouts_requested": 52800,
+ "bf16_base": 1,
+ "grad_accum": 4,
+ "num_iterations": 12,
+ "virtual_gpus": 8,
+ "max_steps": 6240,
+ "save_steps": 360,
+ "rollouts_per_step": 8.533333333333333,
+ "rollouts_total": 53248,
+ "rollouts_per_checkpoint": 3072,
+ "self_distillation_T": 6240
+}

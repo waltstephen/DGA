@@ -1,0 +1,18 @@
+{
+ "setups": {
+  "sudoku_256": {
+   "model": "GSAI-ML/LLaDA-8B-Instruct",
+   "checkpoint": "runs/ablation_sudoku_no_energy/ckpt-178",
+   "gen_length": 256,
+   "diffusion_steps": 128,
+   "block_length": 32,
+   "n": 256,
+   "files": [
+    "sudoku_ablation_sudoku_no_energy_ckpt-178_256_128_0_generations.json",
+    "sudoku_ablation_sudoku_no_energy_ckpt-178_256_128_1_generations.json",
+    "sudoku_ablation_sudoku_no_energy_ckpt-178_256_128_2_generations.json",
+    "sudoku_ablation_sudoku_no_energy_ckpt-178_256_128_3_generations.json"
+   ]
+  }
+ }
+}

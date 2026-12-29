@@ -1,0 +1,32 @@
+{
+ "setups": {
+  "gsm8k_256": {
+   "model": "GSAI-ML/LLaDA-8B-Instruct",
+   "checkpoint": "runs/dga_gsm8k/ckpt-220",
+   "gen_length": 256,
+   "diffusion_steps": 128,
+   "block_length": 32,
+   "n": 1319,
+   "files": [
+    "gsm8k_dga_gsm8k_ckpt-220_256_128_0_generations.json",
+    "gsm8k_dga_gsm8k_ckpt-220_256_128_1_generations.json",
+    "gsm8k_dga_gsm8k_ckpt-220_256_128_2_generations.json",
+    "gsm8k_dga_gsm8k_ckpt-220_256_128_3_generations.json"
+   ]
+  },
+  "gsm8k_512": {
+   "model": "GSAI-ML/LLaDA-8B-Instruct",
+   "checkpoint": "runs/dga_gsm8k/ckpt-220",
+   "gen_length": 512,
+   "diffusion_steps": 256,
+   "block_length": 32,
+   "n": 1319,
+   "files": [
+    "gsm8k_dga_gsm8k_ckpt-220_512_256_0_generations.json",
+    "gsm8k_dga_gsm8k_ckpt-220_512_256_1_generations.json",
+    "gsm8k_dga_gsm8k_ckpt-220_512_256_2_generations.json",
+    "gsm8k_dga_gsm8k_ckpt-220_512_256_3_generations.json"
+   ]
+  }
+ }
+}

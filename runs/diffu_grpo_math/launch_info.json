@@ -1,0 +1,18 @@
+{
+ "method": "d1",
+ "task": "math",
+ "gpus": "6,7",
+ "nproc": 2,
+ "port": 29655,
+ "rollouts_requested": 52800,
+ "bf16_base": 1,
+ "grad_accum": 8,
+ "num_iterations": 12,
+ "global_batch": 96,
+ "max_steps": 6600,
+ "save_steps": 372,
+ "rollouts_per_step": 8.0,
+ "rollouts_total": 52800,
+ "rollouts_per_checkpoint": 2976,
+ "resumed_from": "runs/diffu_grpo_math/checkpoint-3720"
+}

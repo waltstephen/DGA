@@ -1,0 +1,18 @@
+{
+ "method": "d1",
+ "task": "sudoku",
+ "gpus": "6,7",
+ "nproc": 2,
+ "port": 29653,
+ "rollouts_requested": 45600,
+ "bf16_base": 1,
+ "grad_accum": 8,
+ "num_iterations": 8,
+ "global_batch": 96,
+ "max_steps": 3800,
+ "save_steps": 248,
+ "rollouts_per_step": 12.0,
+ "rollouts_total": 45600,
+ "rollouts_per_checkpoint": 2976,
+ "resumed_from": "runs/diffu_grpo_sudoku/checkpoint-1984"
+}

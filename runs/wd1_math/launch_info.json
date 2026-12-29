@@ -1,0 +1,18 @@
+{
+ "method": "wd1",
+ "task": "math",
+ "gpus": "0,1",
+ "nproc": 2,
+ "port": 29641,
+ "rollouts_requested": 52800,
+ "bf16_base": 1,
+ "grad_accum": 4,
+ "num_iterations": 12,
+ "global_batch": 48,
+ "max_steps": 13200,
+ "save_steps": 756,
+ "rollouts_per_step": 4.0,
+ "rollouts_total": 52800,
+ "rollouts_per_checkpoint": 3024,
+ "resumed_from": "runs/wd1_math/checkpoint-6048"
+}

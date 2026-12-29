@@ -1,0 +1,21 @@
+# DGA code, d1 evaluation harness, table / figure scripts and tests (Python 3.10, CUDA 12.8 wheels for torch:
+#   pip install --index-url https://download.pytorch.org/whl/cu128 torch==2.7.1  then  pip install -r requirements.txt)
+torch==2.7.1
+numpy<2
+pandas
+transformers==4.49.0
+accelerate==1.4.0
+peft==0.15.1
+datasets==3.3.2
+safetensors
+huggingface_hub
+tiktoken==0.9.0
+sentencepiece
+scipy
+tqdm
+regex
+sympy
+latex2sympy2
+math-verify
+matplotlib
+pytest
